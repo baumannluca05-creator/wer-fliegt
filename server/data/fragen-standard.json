@@ -5097,5 +5097,944 @@
   ],
   "cat": "stream",
   "diff": 2
+ },
+ {
+  "id": "geo-057",
+  "q": "Wie heißt die Hauptstadt von Marokko?",
+  "a": "Rabat",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-058",
+  "q": "Wie heißt die Hauptstadt von Nigeria?",
+  "a": "Abuja",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-059",
+  "q": "Wie heißt die Hauptstadt von Vietnam?",
+  "a": "Hanoi",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-060",
+  "q": "Wie heißt die Hauptstadt von Kasachstan?",
+  "a": "Astana",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-061",
+  "q": "Wie heißt die Hauptstadt von Slowenien?",
+  "a": "Ljubljana",
+  "alt": [
+   "Laibach"
+  ],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-062",
+  "q": "Wie heißt die Hauptstadt von Island?",
+  "a": "Reykjavík",
+  "alt": [
+   "Reykjavik"
+  ],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-063",
+  "q": "Wie heißt der längste Fluss Europas?",
+  "a": "Wolga",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-064",
+  "q": "Wie heißt der höchste Berg Afrikas?",
+  "a": "Kilimandscharo",
+  "alt": [
+   "Kilimanjaro",
+   "Kibo"
+  ],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-065",
+  "q": "Wie heißt der höchste Berg Südamerikas?",
+  "a": "Aconcagua",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-066",
+  "q": "In welchem Land liegt die Atacama-Wüste?",
+  "a": "Chile",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-067",
+  "q": "Wie heißt der größte See Afrikas?",
+  "a": "Viktoriasee",
+  "alt": [
+   "Victoriasee"
+  ],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-068",
+  "q": "Durch wie viele Länder fließt die Donau?",
+  "a": "10",
+  "alt": [
+   "zehn"
+  ],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-069",
+  "q": "Wie heißt die Landeshauptstadt von Sachsen-Anhalt?",
+  "a": "Magdeburg",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-070",
+  "q": "Wie heißt die Landeshauptstadt von Rheinland-Pfalz?",
+  "a": "Mainz",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-071",
+  "q": "Wie heißt die Landeshauptstadt von Mecklenburg-Vorpommern?",
+  "a": "Schwerin",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-072",
+  "q": "Wie heißt die Landeshauptstadt von Thüringen?",
+  "a": "Erfurt",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-073",
+  "q": "An welchem Fluss liegt Dresden?",
+  "a": "Elbe",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-074",
+  "q": "Wie viele Nachbarländer hat Deutschland?",
+  "a": "9",
+  "alt": [
+   "neun"
+  ],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-075",
+  "q": "In welchem Land liegt Timbuktu?",
+  "a": "Mali",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-076",
+  "q": "Welches Meer liegt zwischen Italien und dem Balkan?",
+  "a": "Adria",
+  "alt": [
+   "Adriatisches Meer"
+  ],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-077",
+  "q": "Welche Meerenge trennt Spanien und Marokko?",
+  "a": "Straße von Gibraltar",
+  "alt": [
+   "Gibraltar"
+  ],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-078",
+  "q": "Auf welcher Insel liegt der Vulkan Ätna?",
+  "a": "Sizilien",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-079",
+  "q": "Zu welchem Königreich gehört Grönland?",
+  "a": "Dänemark",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "ges-048",
+  "q": "In welchem Jahr wurde die Berliner Mauer gebaut?",
+  "a": "1961",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-049",
+  "q": "In welchem Jahr endete der Erste Weltkrieg?",
+  "a": "1918",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-050",
+  "q": "In welchem Jahr begann der Dreißigjährige Krieg?",
+  "a": "1618",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-051",
+  "q": "Wer war der erste Bundespräsident der Bundesrepublik?",
+  "a": "Theodor Heuss",
+  "alt": [
+   "Heuss"
+  ],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-052",
+  "q": "In welchem Jahr wurde Rom der Sage nach gegründet?",
+  "a": "753 v. Chr.",
+  "alt": [
+   "753"
+  ],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-053",
+  "q": "Wie hieß der letzte Zar Russlands?",
+  "a": "Nikolaus II.",
+  "alt": [
+   "Nikolaus",
+   "Nikolai II.",
+   "Nikolai"
+  ],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-054",
+  "q": "In welchem Jahr sank die Titanic?",
+  "a": "1912",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-055",
+  "q": "In welchem Jahr veröffentlichte Luther seine 95 Thesen?",
+  "a": "1517",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-056",
+  "q": "In welchem Jahr fand die Schlacht bei Waterloo statt?",
+  "a": "1815",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-057",
+  "q": "Wer war Bundeskanzler bei der Wiedervereinigung 1990?",
+  "a": "Helmut Kohl",
+  "alt": [
+   "Kohl"
+  ],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-058",
+  "q": "In welchem Jahr traten die beiden deutschen Staaten der UNO bei?",
+  "a": "1973",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-059",
+  "q": "Wer war Präsident der USA während des Amerikanischen Bürgerkriegs?",
+  "a": "Abraham Lincoln",
+  "alt": [
+   "Lincoln"
+  ],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-060",
+  "q": "Wie hieß das Flaggschiff von Kolumbus 1492?",
+  "a": "Santa María",
+  "alt": [
+   "Santa Maria"
+  ],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-061",
+  "q": "Welcher französische König wurde „Sonnenkönig“ genannt?",
+  "a": "Ludwig XIV.",
+  "alt": [
+   "Ludwig der Vierzehnte",
+   "Louis XIV"
+  ],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-062",
+  "q": "Welches Volk baute die Stadt Machu Picchu?",
+  "a": "Inka",
+  "alt": [
+   "Inkas"
+  ],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-063",
+  "q": "Mit welchem römischen Feldherrn war Kleopatra nach Caesars Tod verbündet?",
+  "a": "Marcus Antonius",
+  "alt": [
+   "Antonius",
+   "Mark Anton"
+  ],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "nat-053",
+  "q": "Wie viele Herzen hat ein Oktopus?",
+  "a": "3",
+  "alt": [
+   "drei"
+  ],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "nat-054",
+  "q": "Was ist das chemische Symbol für Natrium?",
+  "a": "Na",
+  "alt": [],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "nat-055",
+  "q": "Welches Element hat das Symbol K?",
+  "a": "Kalium",
+  "alt": [],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "nat-056",
+  "q": "Welcher Planet ist der heißeste im Sonnensystem?",
+  "a": "Venus",
+  "alt": [],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "nat-057",
+  "q": "Wie heißt der größte Mond des Saturn?",
+  "a": "Titan",
+  "alt": [],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "nat-058",
+  "q": "Wie heißt der größte Mond des Jupiter?",
+  "a": "Ganymed",
+  "alt": [],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "nat-059",
+  "q": "Bei wie viel Grad Fahrenheit gefriert Wasser?",
+  "a": "32",
+  "alt": [],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "nat-060",
+  "q": "Wofür ist die Richterskala bekannt?",
+  "a": "Erdbeben",
+  "alt": [
+   "Erdbebenstärke",
+   "Erdbebenmessung"
+  ],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "nat-061",
+  "q": "Wie lautet die chemische Formel von Kochsalz?",
+  "a": "NaCl",
+  "alt": [],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "nat-062",
+  "q": "Wie viele Kilometer legt Licht ungefähr pro Sekunde zurück?",
+  "a": "300.000",
+  "alt": [
+   "300000",
+   "300 000",
+   "299.792"
+  ],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "nat-063",
+  "q": "Welche Blutgruppe gilt als Universalspender?",
+  "a": "0 negativ",
+  "alt": [
+   "0-",
+   "0 neg",
+   "Null negativ"
+  ],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "nat-064",
+  "q": "Wie heißt der sonnennächste Stern nach der Sonne selbst?",
+  "a": "Proxima Centauri",
+  "alt": [
+   "Proxima"
+  ],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "nat-065",
+  "q": "Wie heißt die Wissenschaft von den Pilzen?",
+  "a": "Mykologie",
+  "alt": [],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "spo-047",
+  "q": "Wie viele Spieler hat ein Rugby-Union-Team auf dem Feld?",
+  "a": "15",
+  "alt": [],
+  "cat": "sport",
+  "diff": 3
+ },
+ {
+  "id": "spo-048",
+  "q": "Wie lang ist ein Marathon in Kilometern?",
+  "a": "42,195",
+  "alt": [
+   "42,195 km",
+   "42.195",
+   "42,2"
+  ],
+  "cat": "sport",
+  "diff": 3
+ },
+ {
+  "id": "spo-049",
+  "q": "In welcher Stadt fanden die Olympischen Sommerspiele 2016 statt?",
+  "a": "Rio de Janeiro",
+  "alt": [
+   "Rio"
+  ],
+  "cat": "sport",
+  "diff": 3
+ },
+ {
+  "id": "spo-050",
+  "q": "Wie heißt das Tennis-Grand-Slam-Turnier auf Sand?",
+  "a": "French Open",
+  "alt": [
+   "Roland Garros",
+   "Roland-Garros"
+  ],
+  "cat": "sport",
+  "diff": 3
+ },
+ {
+  "id": "spo-051",
+  "q": "Wie hoch hängt ein Basketballkorb in Metern?",
+  "a": "3,05",
+  "alt": [
+   "3,05 m",
+   "3.05"
+  ],
+  "cat": "sport",
+  "diff": 3
+ },
+ {
+  "id": "spo-052",
+  "q": "Mit welcher Figur führt der König im Schach die Rochade aus?",
+  "a": "Turm",
+  "alt": [],
+  "cat": "sport",
+  "diff": 3
+ },
+ {
+  "id": "spo-053",
+  "q": "In welchem Jahr fand die Fußball-WM zuletzt in Deutschland statt?",
+  "a": "2006",
+  "alt": [],
+  "cat": "sport",
+  "diff": 3
+ },
+ {
+  "id": "spo-054",
+  "q": "Was ist die höchste Punktzahl mit drei Darts?",
+  "a": "180",
+  "alt": [],
+  "cat": "sport",
+  "diff": 3
+ },
+ {
+  "id": "spo-055",
+  "q": "Wie oft wurde Michael Schumacher Formel-1-Weltmeister?",
+  "a": "7",
+  "alt": [
+   "sieben"
+  ],
+  "cat": "sport",
+  "diff": 3
+ },
+ {
+  "id": "spo-056",
+  "q": "Welches Land gewann die erste Fußball-WM 1930?",
+  "a": "Uruguay",
+  "alt": [],
+  "cat": "sport",
+  "diff": 3
+ },
+ {
+  "id": "spo-057",
+  "q": "Wie viele Minuten dauert ein Basketball-Viertel in der NBA?",
+  "a": "12",
+  "alt": [
+   "zwölf"
+  ],
+  "cat": "sport",
+  "diff": 3
+ },
+ {
+  "id": "pop-048",
+  "q": "Wer erfand die Figur Sherlock Holmes?",
+  "a": "Arthur Conan Doyle",
+  "alt": [
+   "Conan Doyle",
+   "Doyle"
+  ],
+  "cat": "popkultur",
+  "diff": 3
+ },
+ {
+  "id": "pop-049",
+  "q": "Wer komponierte die „Mondscheinsonate“?",
+  "a": "Ludwig van Beethoven",
+  "alt": [
+   "Beethoven"
+  ],
+  "cat": "popkultur",
+  "diff": 3
+ },
+ {
+  "id": "pop-050",
+  "q": "Wie heißt die Figur, die man in „The Legend of Zelda“ spielt?",
+  "a": "Link",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 3
+ },
+ {
+  "id": "pop-051",
+  "q": "In welcher Stadt spielt „Breaking Bad“?",
+  "a": "Albuquerque",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 3
+ },
+ {
+  "id": "pop-052",
+  "q": "Wie heißt das Café in der Serie „Friends“?",
+  "a": "Central Perk",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 3
+ },
+ {
+  "id": "pop-053",
+  "q": "Wer spielte Jack in „Titanic“ (1997)?",
+  "a": "Leonardo DiCaprio",
+  "alt": [
+   "DiCaprio"
+  ],
+  "cat": "popkultur",
+  "diff": 3
+ },
+ {
+  "id": "pop-054",
+  "q": "Wie hieß die Band von Freddie Mercury?",
+  "a": "Queen",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 3
+ },
+ {
+  "id": "pop-055",
+  "q": "Wie heißt das Raumschiff von Han Solo?",
+  "a": "Millennium Falcon",
+  "alt": [
+   "Millennium Falke",
+   "Rasender Falke"
+  ],
+  "cat": "popkultur",
+  "diff": 3
+ },
+ {
+  "id": "pop-056",
+  "q": "Wie viele Bücher hat die Harry-Potter-Hauptreihe?",
+  "a": "7",
+  "alt": [
+   "sieben"
+  ],
+  "cat": "popkultur",
+  "diff": 3
+ },
+ {
+  "id": "pop-057",
+  "q": "Wer singt „Bad Guy“ (2019)?",
+  "a": "Billie Eilish",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 3
+ },
+ {
+  "id": "pop-058",
+  "q": "Wie heißt der Erzfeind von Sonic?",
+  "a": "Dr. Eggman",
+  "alt": [
+   "Eggman",
+   "Dr. Robotnik",
+   "Robotnik"
+  ],
+  "cat": "popkultur",
+  "diff": 3
+ },
+ {
+  "id": "pop-059",
+  "q": "Wie heißt der Zeichner von „Asterix“, der die Figur mit René Goscinny erfand?",
+  "a": "Albert Uderzo",
+  "alt": [
+   "Uderzo"
+  ],
+  "cat": "popkultur",
+  "diff": 3
+ },
+ {
+  "id": "pop-060",
+  "q": "In welcher Serie gibt es die „Upside Down“-Welt?",
+  "a": "Stranger Things",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 3
+ },
+ {
+  "id": "ess-047",
+  "q": "Aus welchem Land stammt die Paella?",
+  "a": "Spanien",
+  "alt": [],
+  "cat": "essen",
+  "diff": 3
+ },
+ {
+  "id": "ess-048",
+  "q": "Aus welchem Getreide wird schottischer Malt Whisky gemacht?",
+  "a": "Gerste",
+  "alt": [],
+  "cat": "essen",
+  "diff": 3
+ },
+ {
+  "id": "ess-049",
+  "q": "Welche Nuss ist die Grundlage von Marzipan?",
+  "a": "Mandel",
+  "alt": [
+   "Mandeln"
+  ],
+  "cat": "essen",
+  "diff": 3
+ },
+ {
+  "id": "ess-050",
+  "q": "Aus welchem Land stammt der Camembert?",
+  "a": "Frankreich",
+  "alt": [],
+  "cat": "essen",
+  "diff": 3
+ },
+ {
+  "id": "ess-051",
+  "q": "Aus welchem Land stammt das Gericht Pho?",
+  "a": "Vietnam",
+  "alt": [],
+  "cat": "essen",
+  "diff": 3
+ },
+ {
+  "id": "ess-052",
+  "q": "Wie heißt der japanische scharfe grüne Meerrettich?",
+  "a": "Wasabi",
+  "alt": [],
+  "cat": "essen",
+  "diff": 3
+ },
+ {
+  "id": "ess-053",
+  "q": "Aus welcher Frucht wird Cidre gemacht?",
+  "a": "Apfel",
+  "alt": [
+   "Äpfel"
+  ],
+  "cat": "essen",
+  "diff": 3
+ },
+ {
+  "id": "spr-048",
+  "q": "Was bedeutet „Carpe diem“?",
+  "a": "Nutze den Tag",
+  "alt": [
+   "Pflücke den Tag",
+   "Genieße den Tag"
+  ],
+  "cat": "sprache",
+  "diff": 3
+ },
+ {
+  "id": "spr-049",
+  "q": "Wie nennt man ein Wort mit gegenteiliger Bedeutung?",
+  "a": "Antonym",
+  "alt": [
+   "Gegenwort"
+  ],
+  "cat": "sprache",
+  "diff": 3
+ },
+ {
+  "id": "spr-050",
+  "q": "Wie viele Fälle hat die deutsche Grammatik?",
+  "a": "4",
+  "alt": [
+   "vier"
+  ],
+  "cat": "sprache",
+  "diff": 3
+ },
+ {
+  "id": "spr-051",
+  "q": "Nach welchem Fall fragt man mit „wessen“?",
+  "a": "Genitiv",
+  "alt": [
+   "Wesfall"
+  ],
+  "cat": "sprache",
+  "diff": 3
+ },
+ {
+  "id": "spr-052",
+  "q": "Was heißt „Danke“ auf Japanisch?",
+  "a": "Arigato",
+  "alt": [
+   "Arigatou",
+   "Arigatō"
+  ],
+  "cat": "sprache",
+  "diff": 3
+ },
+ {
+  "id": "spr-053",
+  "q": "Was heißt „Eichhörnchen“ auf Englisch?",
+  "a": "Squirrel",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 3
+ },
+ {
+  "id": "spr-054",
+  "q": "Was heißt „Glühbirne“ auf Englisch?",
+  "a": "Light bulb",
+  "alt": [
+   "Lightbulb",
+   "bulb"
+  ],
+  "cat": "sprache",
+  "diff": 3
+ },
+ {
+  "id": "spr-055",
+  "q": "Wie nennt man die Lehre von der Herkunft der Wörter?",
+  "a": "Etymologie",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 3
+ },
+ {
+  "id": "spr-056",
+  "q": "Wie viele Buchstaben hat das griechische Alphabet?",
+  "a": "24",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 3
+ },
+ {
+  "id": "spr-057",
+  "q": "Was heißt „Schildkröte“ auf Englisch?",
+  "a": "Turtle",
+  "alt": [
+   "Tortoise"
+  ],
+  "cat": "sprache",
+  "diff": 3
+ },
+ {
+  "id": "spr-058",
+  "q": "Was bedeutet das lateinische „Veni, vidi, vici“?",
+  "a": "Ich kam, sah und siegte",
+  "alt": [
+   "Ich kam, ich sah, ich siegte"
+  ],
+  "cat": "sprache",
+  "diff": 3
+ },
+ {
+  "id": "mat-052",
+  "q": "Was ist 13 mal 13?",
+  "a": "169",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 3
+ },
+ {
+  "id": "mat-053",
+  "q": "Wie viele Grad ergibt die Winkelsumme in einem Viereck?",
+  "a": "360",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 3
+ },
+ {
+  "id": "mat-054",
+  "q": "Was ist die nächste Primzahl nach 13?",
+  "a": "17",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 3
+ },
+ {
+  "id": "mat-055",
+  "q": "Wie viel sind 15 Prozent von 200?",
+  "a": "30",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 3
+ },
+ {
+  "id": "mat-056",
+  "q": "Für welche Zahl steht das römische L?",
+  "a": "50",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 3
+ },
+ {
+  "id": "mat-057",
+  "q": "Für welche Zahl steht das römische M?",
+  "a": "1000",
+  "alt": [
+   "tausend"
+  ],
+  "cat": "mathe",
+  "diff": 3
+ },
+ {
+  "id": "mat-058",
+  "q": "Was ist 1000 geteilt durch 8?",
+  "a": "125",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 3
+ },
+ {
+  "id": "mat-059",
+  "q": "Was ist 99 mal 3?",
+  "a": "297",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 3
+ },
+ {
+  "id": "mat-060",
+  "q": "Wie viel ist ein Achtel von 64?",
+  "a": "8",
+  "alt": [
+   "acht"
+  ],
+  "cat": "mathe",
+  "diff": 3
  }
 ]

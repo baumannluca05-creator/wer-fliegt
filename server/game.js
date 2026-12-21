@@ -15,7 +15,7 @@ export const DEFAULT_SETTINGS = {
   showQuestionOnScreen: false,
   finalQuestions: 5,
   categories: null, // null = alle
-  difficulties: [1, 2, 3],
+  difficulties: [2, 3],
 }
 
 const realTimers = {

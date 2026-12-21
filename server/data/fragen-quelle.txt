@@ -573,3 +573,116 @@
 1|Wie viele Tage hat ein normales Jahr?|365
 1|Wie viele Spieler sind bei „Mensch ärgere dich nicht“ höchstens dabei?|4|vier
 2|Wie viele Felder hat ein Tic-Tac-Toe-Spiel?|9|neun
+
+# ===== Schwere Fragen (Nachschub 21.12.) =====
+## geografie
+3|Wie heißt die Hauptstadt von Marokko?|Rabat
+3|Wie heißt die Hauptstadt von Nigeria?|Abuja
+3|Wie heißt die Hauptstadt von Vietnam?|Hanoi
+3|Wie heißt die Hauptstadt von Kasachstan?|Astana
+3|Wie heißt die Hauptstadt von Slowenien?|Ljubljana|Laibach
+3|Wie heißt die Hauptstadt von Island?|Reykjavík|Reykjavik
+3|Wie heißt der längste Fluss Europas?|Wolga
+3|Wie heißt der höchste Berg Afrikas?|Kilimandscharo|Kilimanjaro;Kibo
+3|Wie heißt der höchste Berg Südamerikas?|Aconcagua
+3|In welchem Land liegt die Atacama-Wüste?|Chile
+3|Wie heißt der größte See Afrikas?|Viktoriasee|Victoriasee
+3|Durch wie viele Länder fließt die Donau?|10|zehn
+3|Wie heißt die Landeshauptstadt von Sachsen-Anhalt?|Magdeburg
+3|Wie heißt die Landeshauptstadt von Rheinland-Pfalz?|Mainz
+3|Wie heißt die Landeshauptstadt von Mecklenburg-Vorpommern?|Schwerin
+3|Wie heißt die Landeshauptstadt von Thüringen?|Erfurt
+3|An welchem Fluss liegt Dresden?|Elbe
+3|Wie viele Nachbarländer hat Deutschland?|9|neun
+3|In welchem Land liegt Timbuktu?|Mali
+3|Welches Meer liegt zwischen Italien und dem Balkan?|Adria|Adriatisches Meer
+3|Welche Meerenge trennt Spanien und Marokko?|Straße von Gibraltar|Gibraltar
+3|Auf welcher Insel liegt der Vulkan Ätna?|Sizilien
+3|Zu welchem Königreich gehört Grönland?|Dänemark
+## geschichte
+3|In welchem Jahr wurde die Berliner Mauer gebaut?|1961
+3|In welchem Jahr endete der Erste Weltkrieg?|1918
+3|In welchem Jahr begann der Dreißigjährige Krieg?|1618
+3|Wer war der erste Bundespräsident der Bundesrepublik?|Theodor Heuss|Heuss
+3|In welchem Jahr wurde Rom der Sage nach gegründet?|753 v. Chr.|753
+3|Wie hieß der letzte Zar Russlands?|Nikolaus II.|Nikolaus;Nikolai II.;Nikolai
+3|In welchem Jahr sank die Titanic?|1912
+3|In welchem Jahr veröffentlichte Luther seine 95 Thesen?|1517
+3|In welchem Jahr fand die Schlacht bei Waterloo statt?|1815
+3|Wer war Bundeskanzler bei der Wiedervereinigung 1990?|Helmut Kohl|Kohl
+3|In welchem Jahr traten die beiden deutschen Staaten der UNO bei?|1973
+3|Wer war Präsident der USA während des Amerikanischen Bürgerkriegs?|Abraham Lincoln|Lincoln
+3|Wie hieß das Flaggschiff von Kolumbus 1492?|Santa María|Santa Maria
+3|Welcher französische König wurde „Sonnenkönig“ genannt?|Ludwig XIV.|Ludwig der Vierzehnte;Louis XIV
+3|Welches Volk baute die Stadt Machu Picchu?|Inka|Inkas
+3|Mit welchem römischen Feldherrn war Kleopatra nach Caesars Tod verbündet?|Marcus Antonius|Antonius;Mark Anton
+## natur
+3|Wie viele Herzen hat ein Oktopus?|3|drei
+3|Was ist das chemische Symbol für Natrium?|Na
+3|Welches Element hat das Symbol K?|Kalium
+3|Welcher Planet ist der heißeste im Sonnensystem?|Venus
+3|Wie heißt der größte Mond des Saturn?|Titan
+3|Wie heißt der größte Mond des Jupiter?|Ganymed
+3|Bei wie viel Grad Fahrenheit gefriert Wasser?|32
+3|Wofür ist die Richterskala bekannt?|Erdbeben|Erdbebenstärke;Erdbebenmessung
+3|Wie lautet die chemische Formel von Kochsalz?|NaCl
+3|Wie viele Kilometer legt Licht ungefähr pro Sekunde zurück?|300.000|300000;300 000;299.792
+3|Welche Blutgruppe gilt als Universalspender?|0 negativ|0-;0 neg;Null negativ
+3|Wie heißt der sonnennächste Stern nach der Sonne selbst?|Proxima Centauri|Proxima
+3|Wie heißt die Wissenschaft von den Pilzen?|Mykologie
+## sport
+3|Wie viele Spieler hat ein Rugby-Union-Team auf dem Feld?|15
+3|Wie lang ist ein Marathon in Kilometern?|42,195|42,195 km;42.195;42,2
+3|In welcher Stadt fanden die Olympischen Sommerspiele 2016 statt?|Rio de Janeiro|Rio
+3|Wie heißt das Tennis-Grand-Slam-Turnier auf Sand?|French Open|Roland Garros;Roland-Garros
+3|Wie hoch hängt ein Basketballkorb in Metern?|3,05|3,05 m;3.05
+3|Mit welcher Figur führt der König im Schach die Rochade aus?|Turm
+3|In welchem Jahr fand die Fußball-WM zuletzt in Deutschland statt?|2006
+3|Was ist die höchste Punktzahl mit drei Darts?|180
+3|Wie oft wurde Michael Schumacher Formel-1-Weltmeister?|7|sieben
+3|Welches Land gewann die erste Fußball-WM 1930?|Uruguay
+3|Wie viele Minuten dauert ein Basketball-Viertel in der NBA?|12|zwölf
+## popkultur
+3|Wer erfand die Figur Sherlock Holmes?|Arthur Conan Doyle|Conan Doyle;Doyle
+3|Wer komponierte die „Mondscheinsonate“?|Ludwig van Beethoven|Beethoven
+3|Wie heißt die Figur, die man in „The Legend of Zelda“ spielt?|Link
+3|In welcher Stadt spielt „Breaking Bad“?|Albuquerque
+3|Wie heißt das Café in der Serie „Friends“?|Central Perk
+3|Wer spielte Jack in „Titanic“ (1997)?|Leonardo DiCaprio|DiCaprio
+3|Wie hieß die Band von Freddie Mercury?|Queen
+3|Wie heißt das Raumschiff von Han Solo?|Millennium Falcon|Millennium Falke;Rasender Falke
+3|Wie viele Bücher hat die Harry-Potter-Hauptreihe?|7|sieben
+3|Wer singt „Bad Guy“ (2019)?|Billie Eilish
+3|Wie heißt der Erzfeind von Sonic?|Dr. Eggman|Eggman;Dr. Robotnik;Robotnik
+3|Wie heißt der Zeichner von „Asterix“, der die Figur mit René Goscinny erfand?|Albert Uderzo|Uderzo
+3|In welcher Serie gibt es die „Upside Down“-Welt?|Stranger Things
+## essen
+3|Aus welchem Land stammt die Paella?|Spanien
+3|Aus welchem Getreide wird schottischer Malt Whisky gemacht?|Gerste
+3|Welche Nuss ist die Grundlage von Marzipan?|Mandel|Mandeln
+3|Aus welchem Land stammt der Camembert?|Frankreich
+3|Aus welchem Land stammt das Gericht Pho?|Vietnam
+3|Wie heißt der japanische scharfe grüne Meerrettich?|Wasabi
+3|Aus welcher Frucht wird Cidre gemacht?|Apfel|Äpfel
+## sprache
+3|Was bedeutet „Carpe diem“?|Nutze den Tag|Pflücke den Tag;Genieße den Tag
+3|Wie nennt man ein Wort mit gegenteiliger Bedeutung?|Antonym|Gegenwort
+3|Wie viele Fälle hat die deutsche Grammatik?|4|vier
+3|Nach welchem Fall fragt man mit „wessen“?|Genitiv|Wesfall
+3|Was heißt „Danke“ auf Japanisch?|Arigato|Arigatou;Arigatō
+3|Was heißt „Eichhörnchen“ auf Englisch?|Squirrel
+3|Was heißt „Glühbirne“ auf Englisch?|Light bulb|Lightbulb;bulb
+3|Wie nennt man die Lehre von der Herkunft der Wörter?|Etymologie
+3|Wie viele Buchstaben hat das griechische Alphabet?|24
+3|Was heißt „Schildkröte“ auf Englisch?|Turtle|Tortoise
+3|Was bedeutet das lateinische „Veni, vidi, vici“?|Ich kam, sah und siegte|Ich kam, ich sah, ich siegte
+## mathe
+3|Was ist 13 mal 13?|169
+3|Wie viele Grad ergibt die Winkelsumme in einem Viereck?|360
+3|Was ist die nächste Primzahl nach 13?|17
+3|Wie viel sind 15 Prozent von 200?|30
+3|Für welche Zahl steht das römische L?|50
+3|Für welche Zahl steht das römische M?|1000|tausend
+3|Was ist 1000 geteilt durch 8?|125
+3|Was ist 99 mal 3?|297
+3|Wie viel ist ein Achtel von 64?|8|acht

@@ -63,12 +63,12 @@ Fragenliste akzeptiert ist, warnt der Host-Screen.
 
 Startleben 1–5 · Rundendauer 1–5 min · Antwortzeit aus/5–20 s · Abstimmung anonym/offen · Auto-Auflösung ·
 Geister · Frage auf dem Game Screen zeigen (Standard aus) · Finale 3/5/7/10 Fragen · Kategorien und
-Schwierigkeit an/aus. Leben lassen sich jederzeit in der Spielerliste mit − / + ändern (Bonusleben).
+Schwierigkeit an/aus (Standard: mittel + schwer, „leicht“ zuschaltbar). Leben lassen sich jederzeit in der Spielerliste mit − / + ändern (Bonusleben).
 
 ## Fragen
 
-392 eingebaute Fragen in 8 Kategorien (Geografie, Geschichte, Naturwissenschaft, Sport, Popkultur,
-Essen & Trinken, Sprache, Mathe), überwiegend leicht bis mittel. Keine Frage kommt in einem Spiel doppelt.
+656 eingebaute Fragen in 9 Kategorien (Geografie, Geschichte, Naturwissenschaft, Sport, Popkultur,
+Essen & Trinken, Sprache, Mathe, Stream-Klassiker) – 266 leicht, 262 mittel, 128 schwer. Keine Frage kommt in einem Spiel doppelt.
 
 **Editor:** `/editor` (auch aus dem Host-Menü) – suchen, filtern, bearbeiten, löschen, neu anlegen,
 Export als CSV/JSON, „Standard wiederherstellen“.
