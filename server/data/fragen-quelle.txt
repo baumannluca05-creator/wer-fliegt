@@ -1,0 +1,411 @@
+# Quelle für fragen-standard.json – mit `node server/data/build-fragen.js` umwandeln.
+# Format: Schwierigkeit(1-3)|Frage|Lösung|Alternativen (mit ; getrennt)
+# Kategorie-Blöcke beginnen mit "## schlüssel"
+
+## geografie
+1|Wie heißt die Hauptstadt von Frankreich?|Paris
+1|Wie heißt die Hauptstadt von Italien?|Rom
+1|Wie heißt die Hauptstadt von Spanien?|Madrid
+1|Wie heißt die Hauptstadt von Österreich?|Wien
+1|Wie heißt die Hauptstadt von Deutschland?|Berlin
+2|Wie heißt die Hauptstadt der Schweiz?|Bern
+2|Wie heißt die Hauptstadt von Australien?|Canberra
+2|Wie heißt die Hauptstadt von Kanada?|Ottawa
+1|Wie heißt die Hauptstadt von Japan?|Tokio|Tokyo
+2|Wie heißt die Hauptstadt der Türkei?|Ankara
+2|Wie heißt die Hauptstadt von Brasilien?|Brasília|Brasilia
+2|Wie heißt die Hauptstadt von Norwegen?|Oslo
+2|Wie heißt die Hauptstadt von Portugal?|Lissabon|Lisboa
+3|Wie heißt die Hauptstadt von Neuseeland?|Wellington
+3|Wie heißt die Hauptstadt von Kroatien?|Zagreb
+1|Welcher Fluss fließt durch Köln?|Rhein
+1|Welcher Fluss fließt durch Hamburg?|Elbe
+2|Welcher Fluss fließt durch Wien, Budapest und Belgrad?|Donau
+2|An welchem Fluss liegt Frankfurt am Main?|Main
+2|Wie heißt der längste Fluss Afrikas?|Nil
+1|Wie heißt der höchste Berg Deutschlands?|Zugspitze
+1|Wie heißt der höchste Berg der Erde?|Mount Everest|Everest;Chomolungma
+1|Auf welchem Kontinent liegt Ägypten?|Afrika
+1|Wie viele Bundesländer hat Deutschland?|16|sechzehn
+2|Welches ist das flächenmäßig größte deutsche Bundesland?|Bayern
+2|Welches ist das flächenmäßig kleinste deutsche Bundesland?|Bremen
+1|Wie heißt die Landeshauptstadt von Bayern?|München
+2|Wie heißt die Landeshauptstadt von Nordrhein-Westfalen?|Düsseldorf
+2|Wie heißt die Landeshauptstadt von Niedersachsen?|Hannover
+2|Wie heißt die Landeshauptstadt von Sachsen?|Dresden
+2|Wie heißt die Landeshauptstadt von Hessen?|Wiesbaden
+2|Wie heißt die Landeshauptstadt von Baden-Württemberg?|Stuttgart
+1|Welches Land hat die Form eines Stiefels?|Italien
+1|Wie heißt der größte Ozean der Erde?|Pazifik|Pazifischer Ozean;Stiller Ozean
+1|Welches ist das flächenmäßig größte Land der Erde?|Russland
+2|In welchem Land liegt Machu Picchu?|Peru
+1|In welcher Stadt steht das Brandenburger Tor?|Berlin
+1|In welcher Stadt steht das Kolosseum?|Rom
+2|An welches Meer grenzt Mecklenburg-Vorpommern?|Ostsee
+3|Wie heißt der größte See, der komplett in Deutschland liegt?|Müritz
+2|Wie heißt die größte Insel Deutschlands?|Rügen
+1|Wie heißt die größte Wüste Afrikas?|Sahara
+2|Welches Land hat die meisten Einwohner der Welt (Stand 2025)?|Indien
+1|In welchem Land stehen die Pyramiden von Gizeh?|Ägypten
+2|Welche Stadt nennt man auch „Big Apple“?|New York|New York City;NYC
+2|Welcher US-Bundesstaat ist flächenmäßig der größte?|Alaska
+2|Welches Gebirge gilt als Grenze zwischen Europa und Asien?|Ural
+2|In welchem Land liegt die Stadt Krakau?|Polen
+2|Wie heißt das kleinste Land der Welt?|Vatikanstadt|Vatikan
+2|Zu welchem Land gehören die Kanarischen Inseln?|Spanien
+1|Welches Nachbarland Deutschlands beginnt mit „D“?|Dänemark
+2|Welches Land liegt zwischen Spanien und Frankreich in den Pyrenäen?|Andorra
+2|Auf welcher Insel liegt die Stadt Palma?|Mallorca
+2|In welchem Land liegt Amsterdam?|Niederlande|Holland
+1|Welche Stadt ist die größte Deutschlands?|Berlin
+2|Welche Stadt ist die zweitgrößte Deutschlands?|Hamburg
+
+## geschichte
+1|In welchem Jahr fiel die Berliner Mauer?|1989
+1|In welchem Jahr wurde Deutschland wiedervereinigt?|1990
+1|An welchem Datum ist der Tag der Deutschen Einheit?|3. Oktober|03.10.;3.10.;3. Oktober 1990
+2|In welchem Jahr begann der Zweite Weltkrieg?|1939
+2|In welchem Jahr endete der Zweite Weltkrieg?|1945
+2|In welchem Jahr begann der Erste Weltkrieg?|1914
+1|Wer war der erste Bundeskanzler der Bundesrepublik?|Konrad Adenauer|Adenauer
+2|Welcher Kanzler regierte von 1982 bis 1998?|Helmut Kohl|Kohl
+1|Wer war die erste Bundeskanzlerin Deutschlands?|Angela Merkel|Merkel
+1|Wer segelte 1492 im Auftrag Spaniens nach Amerika?|Christoph Kolumbus|Kolumbus;Columbus
+1|In welchem Jahr landeten erstmals Menschen auf dem Mond?|1969
+1|Wer betrat als erster Mensch den Mond?|Neil Armstrong|Armstrong
+1|Wer war der erste Mensch im Weltall?|Juri Gagarin|Gagarin;Yuri Gagarin
+2|Wer erfand in Europa den Buchdruck mit beweglichen Lettern?|Johannes Gutenberg|Gutenberg
+2|Wer veröffentlichte 1517 die 95 Thesen?|Martin Luther|Luther
+2|Welcher französische Kaiser verlor 1815 die Schlacht bei Waterloo?|Napoleon|Napoleon Bonaparte;Napoleon I.
+1|Welches Schiff sank 1912 nach einer Kollision mit einem Eisberg?|Titanic
+2|In welcher Stadt wurde John F. Kennedy 1963 erschossen?|Dallas
+2|Welche antike Stadt wurde 79 n. Chr. beim Ausbruch des Vesuvs verschüttet?|Pompeji|Pompeii
+1|Wer war der erste Präsident der USA?|George Washington|Washington
+3|Wer war der erste römische Kaiser?|Augustus|Octavian;Oktavian
+2|Wie hieß die ägyptische Königin, die mit Caesar und Marcus Antonius liiert war?|Kleopatra|Cleopatra
+1|Wie viele Jahre dauerte der Dreißigjährige Krieg?|30|dreißig;30 Jahre
+3|Wie viele Jahre dauerte der Hundertjährige Krieg?|116|116 Jahre
+2|In welchem Jahr begann die Französische Revolution?|1789
+2|Wer war von 1971 bis 1989 SED-Chef und Staatsführer der DDR?|Erich Honecker|Honecker
+2|Welche Stadt war bis 1990 Hauptstadt der Bundesrepublik?|Bonn
+2|Welches Land schenkte den USA die Freiheitsstatue?|Frankreich
+2|Wie nennt man die nordischen Seefahrer, die um das Jahr 1000 Amerika erreichten?|Wikinger|Normannen
+1|Wie heißt das riesige Bauwerk, das China gegen Angreifer aus dem Norden schützen sollte?|Chinesische Mauer|Große Mauer
+2|Wessen Pharaonengrab wurde 1922 fast unberührt entdeckt?|Tutanchamun|Tutenchamun;Tut-Ench-Amun
+1|Wer malte die Mona Lisa?|Leonardo da Vinci|da Vinci;Leonardo
+2|Welcher US-Präsident wurde 1865 ermordet, kurz nach dem Ende des Bürgerkriegs?|Abraham Lincoln|Lincoln
+3|Gegen welche Stadt kämpfte Rom in den Punischen Kriegen?|Karthago|Karthager
+2|In welchem Jahr wurde die Bundesrepublik Deutschland gegründet?|1949
+1|Welche Währung hatte Deutschland vor dem Euro?|Deutsche Mark|D-Mark;Mark;DM
+2|In welchem Jahr wurde der Euro als Bargeld eingeführt?|2002
+2|Welcher Staat war im Kalten Krieg der große Gegenspieler der USA?|Sowjetunion|UdSSR;SU
+2|Welche Stadt wurde 1945 als erste von einer Atombombe getroffen?|Hiroshima
+2|Welcher griechische Dichter soll die „Ilias“ und die „Odyssee“ verfasst haben?|Homer
+1|Wer war von 1952 bis 2022 Königin des Vereinigten Königreichs?|Elisabeth II.|Elizabeth II;Queen Elizabeth;Elisabeth;Elizabeth
+1|Wie viele Tiere jeder Art nahm Mose mit auf die Arche?|Keine – das war Noah|keine;null;Noah
+2|Welcher Wissenschaftler entwickelte die Evolutionstheorie mit der „natürlichen Selektion“?|Charles Darwin|Darwin
+2|Wie hieß der italienische Seefahrer, nach dem Amerika benannt wurde?|Amerigo Vespucci|Vespucci
+2|In welcher Stadt steht der Schiefe Turm?|Pisa
+2|Wie hieß das Weltreich, dessen Hauptstadt Rom war?|Römisches Reich|Römer;Imperium Romanum
+2|Welcher König baute das Schloss Neuschwanstein?|Ludwig II.|Ludwig II;Ludwig der Zweite;König Ludwig
+
+## natur
+1|Wie viele Beine hat eine Spinne?|8|acht
+1|Wie viele Beine hat ein Insekt?|6|sechs
+1|Welcher Planet ist der Sonne am nächsten?|Merkur
+1|Welcher Planet ist der größte unseres Sonnensystems?|Jupiter
+1|Welcher Planet wird „der Rote Planet“ genannt?|Mars
+1|Wie viele Planeten hat unser Sonnensystem?|8|acht
+2|Welcher Planet hat die auffälligsten Ringe?|Saturn
+1|Welches chemische Symbol hat Gold?|Au
+2|Welches chemische Symbol hat Eisen?|Fe
+1|Welches Element hat das chemische Symbol O?|Sauerstoff
+2|Welches Element hat das chemische Symbol Na?|Natrium
+1|Wie lautet die chemische Formel von Wasser?|H2O|H₂O
+1|Bei wie viel Grad Celsius kocht Wasser auf Meereshöhe?|100|100 Grad
+1|Bei wie viel Grad Celsius gefriert Wasser?|0|null;0 Grad
+2|Welches ist das größte Organ des Menschen?|Haut
+2|Wie viele Knochen hat ein erwachsener Mensch ungefähr?|206
+2|Wie viele Zähne hat ein Erwachsener normalerweise inklusive Weisheitszähnen?|32
+2|Welches Gas nehmen Pflanzen bei der Fotosynthese auf?|Kohlendioxid|CO2;Kohlenstoffdioxid
+2|Welches Gas macht den größten Teil der Luft aus?|Stickstoff
+1|Welches ist das größte Tier der Erde?|Blauwal
+1|Welches ist das schnellste Landtier?|Gepard
+1|Wie heißt der Stern im Zentrum unseres Sonnensystems?|Sonne
+3|Wie lange braucht das Sonnenlicht ungefähr bis zur Erde?|8 Minuten|acht Minuten;8 min;8
+2|Wer entwickelte die Relativitätstheorie?|Albert Einstein|Einstein
+3|Wer entdeckte 1928 das Penicillin?|Alexander Fleming|Fleming
+2|Wie heißt die Einheit der elektrischen Spannung?|Volt
+3|Wie heißt die Einheit der Kraft?|Newton
+1|Welches ist das größte Landtier?|Afrikanischer Elefant|Elefant
+1|Welche Farbe entsteht, wenn man Blau und Gelb mischt?|Grün
+2|Wie viele Farben hat ein Regenbogen traditionell?|7|sieben
+1|Wie heißt der natürliche Begleiter der Erde am Nachthimmel?|Mond
+2|Welche Schicht der Atmosphäre schützt uns vor UV-Strahlung?|Ozonschicht|Ozon
+3|Wie viele Chromosomen hat ein Mensch normalerweise?|46
+2|Welches Metall ist bei Raumtemperatur flüssig?|Quecksilber
+2|Welcher Vogel kann als einziger auch rückwärts fliegen?|Kolibri
+1|Welches dieser Tiere ist ein Säugetier: Hai, Delfin oder Thunfisch?|Delfin|Delphin
+1|Wie heißen die Jungtiere von Kühen?|Kälber|Kalb
+2|Wie viele Magenabschnitte hat eine Kuh?|4|vier
+2|Wie heißt die Wissenschaft von den Sternen und dem Weltall?|Astronomie
+2|Wie heißen die Blutgefäße, die Blut vom Herzen wegführen?|Arterien|Arterie;Schlagadern;Schlagader
+1|Was stellen Bienen aus Nektar her?|Honig
+2|Wie heißt der Vorgang, bei dem Pflanzen mit Licht Zucker herstellen?|Fotosynthese|Photosynthese
+2|Welches Organ filtert das Blut und bildet Urin?|Niere|Nieren
+2|Welches ist das härteste natürliche Mineral?|Diamant
+1|Was wiegt mehr: ein Kilo Federn oder ein Kilo Eisen?|Gleich viel|beides gleich;gleich;keins
+1|Welche Farbe hat ein Schimmel (das Pferd)?|Weiß
+2|Wie heißt das kleinste Teilchen eines chemischen Elements?|Atom
+2|Wie nennt man Tiere, die nur Pflanzen fressen?|Pflanzenfresser|Herbivoren
+1|Wie viele Arme hat ein Krake?|8|acht
+2|Was ist ein Wal: ein Fisch oder ein Säugetier?|Säugetier
+2|Wie heißt das Organ, mit dem Fische atmen?|Kiemen|Kieme
+2|Welches Tier ist das Wappentier Australiens neben dem Emu?|Känguru
+
+## sport
+1|Wie viele Spieler einer Mannschaft stehen beim Fußball auf dem Feld?|11|elf
+1|Wie viele Spieler pro Team stehen beim Basketball auf dem Feld?|5|fünf
+2|Wie viele Spieler pro Team stehen beim Volleyball auf dem Feld?|6|sechs
+2|Wie viele Spieler pro Team stehen beim Handball auf dem Feld (mit Torwart)?|7|sieben
+1|Wie oft wurde die deutsche Männer-Nationalmannschaft Fußball-Weltmeister?|4|vier;viermal
+1|In welchem Jahr wurde Deutschland zuletzt Fußball-Weltmeister?|2014
+2|In welchem Land fand die Fußball-WM 2014 statt?|Brasilien
+1|Wie lange dauert ein Fußballspiel regulär (ohne Nachspielzeit)?|90 Minuten|90
+1|Wie viele Ringe hat das olympische Symbol?|5|fünf
+2|Wie lang ist ein Marathon?|42,195 Kilometer|42 km;42;42,195;42,2 km
+2|In welcher Sportart gibt es ein „Hole-in-One“?|Golf
+2|In welcher Sportart gibt es „Strike“ und „Spare“?|Bowling|Kegeln
+1|Welche Karte zeigt der Schiedsrichter beim Platzverweis im Fußball?|Rote Karte|Rot
+2|Wie viele Punkte gibt ein Touchdown im American Football?|6|sechs
+1|Wie heißt das berühmte Rasen-Tennisturnier in London?|Wimbledon
+1|Welcher Münchner Verein hat die meisten deutschen Meistertitel?|FC Bayern München|Bayern;FC Bayern;Bayern München
+2|Wie viele Felder hat ein Schachbrett?|64
+2|Welche Schachfigur zieht nur diagonal?|Läufer
+2|Wie nennt man im Tennis den Spielstand 40:40?|Einstand|Deuce
+2|Wie viele Minuten dauert ein Drittel im Eishockey?|20
+1|Mit welchem Spielgerät wird Eishockey gespielt?|Puck|Scheibe
+2|In welcher deutschen Stadt fanden 1972 Olympische Sommerspiele statt?|München
+3|In welcher Stadt finden die Olympischen Sommerspiele 2028 statt?|Los Angeles|LA
+2|Wie viele Löcher hat ein normaler Golfplatz?|18
+1|Welcher deutsche Formel-1-Fahrer wurde siebenmal Weltmeister?|Michael Schumacher|Schumacher
+3|Wie oft wurde Sebastian Vettel Formel-1-Weltmeister?|4|vier;viermal
+1|Wie nennt man drei Tore eines Spielers in einem Spiel?|Hattrick|Hat-Trick
+1|Wie viele Punkte zählt ein Wurf von hinter der Dreierlinie im Basketball?|3|drei
+1|Wie heißt die höchste deutsche Fußballliga?|Bundesliga|1. Bundesliga
+2|Aus welchem Land kommt die Kampfsportart Judo?|Japan
+2|Wie viele Pins stehen beim Bowling?|10|zehn
+1|Wie heißt das berühmteste Radrennen Frankreichs?|Tour de France
+3|Wie hoch hängt ein Basketballkorb?|3,05 Meter|3,05;3,05 m;3 Meter
+2|Welcher 17-jährige Deutsche gewann 1985 Wimbledon?|Boris Becker|Becker
+2|Für welches Land spielt Lionel Messi?|Argentinien
+3|Bei welchem Verein spielte Cristiano Ronaldo vor seinem Wechsel zu Real Madrid 2009?|Manchester United|ManU;Man United;Manchester
+2|Wie viele Gewinnsätze braucht man im Herren-Einzel bei Grand-Slam-Turnieren?|3|drei
+3|In welcher Sportart wird der Stanley Cup vergeben?|Eishockey
+2|Welche Sportart kombiniert Schwimmen, Radfahren und Laufen?|Triathlon
+2|Wie lang ist ein olympisches Schwimmbecken?|50 Meter|50;50 m
+1|Zu welcher Sportart gehört der „Slam Dunk“?|Basketball
+2|Welches Land hat die meisten Fußball-WM-Titel?|Brasilien
+2|Wie viele Spieler stehen beim Eishockey pro Team auf dem Eis (mit Torwart)?|6|sechs
+2|In welcher Sportart gibt es einen „Bully“?|Eishockey|Hockey;Feldhockey
+1|Wie heißt der Torwart-Bereich im Fußball, in dem er den Ball mit der Hand spielen darf?|Strafraum|Sechzehner;Strafraum/16er
+2|Wie viele Punkte bekommt man beim Darts maximal mit einem Wurf?|60
+
+## popkultur
+1|Wie heißt der Zauberschüler mit der Blitznarbe?|Harry Potter|Harry
+2|Wie heißt die Zauberschule von Harry Potter?|Hogwarts
+1|Wie heißt die berühmte Disney-Maus?|Micky Maus|Mickey Mouse;Micky;Mickey
+1|Wie heißt der gelbe Schwamm, der in einer Ananas unter dem Meer wohnt?|SpongeBob|SpongeBob Schwammkopf
+2|Wie heißt SpongeBobs bester Freund, ein Seestern?|Patrick|Patrick Star
+1|Welche Hautfarbe hat Shrek?|Grün
+1|Wie heißt der kleine Clownfisch, der in einem Pixar-Film gesucht wird?|Nemo
+1|Wie heißt die Königin mit Eiskräften in „Die Eiskönigin“?|Elsa
+1|Wie heißt der Schneemann aus „Die Eiskönigin“?|Olaf
+2|Welche Band sang „Yellow Submarine“?|The Beatles|Beatles
+1|Wer wird „King of Pop“ genannt?|Michael Jackson|Jackson
+1|Wie heißt der Bösewicht mit schwarzer Maske und Atemgeräusch in „Star Wars“?|Darth Vader|Vader;Anakin Skywalker
+2|Wie heißt der kleine grüne Jedi-Meister in „Star Wars“?|Yoda|Meister Yoda
+3|Welche Pille schluckt Neo in „Matrix“ – die rote oder die blaue?|Die rote|rot;rote
+1|Wie heißen die kleinen gelben Helfer aus „Ich – Einfach unverbesserlich“?|Minions
+2|Welcher Marvel-Held wird zum grünen Riesen, wenn er wütend ist?|Hulk|Bruce Banner
+2|Wie lautet Batmans bürgerlicher Name?|Bruce Wayne
+2|Wie lautet Spider-Mans bürgerlicher Name?|Peter Parker
+2|In welcher Stadt wohnen die Simpsons?|Springfield
+1|Wie heißt der Vater der Simpsons?|Homer|Homer Simpson
+1|Wie heißt das gelbe Elektro-Pokémon, das Ash begleitet?|Pikachu
+1|Wie heißt der Nintendo-Klempner mit roter Mütze?|Mario|Super Mario
+2|Wie heißt Marios Bruder?|Luigi
+2|Wie heißt die Prinzessin, die Mario immer wieder rettet?|Peach|Prinzessin Peach
+2|Welches Klötzchen-Spiel ist das meistverkaufte Videospiel aller Zeiten?|Minecraft
+3|In welcher Kleinstadt spielt die Serie „Stranger Things“?|Hawkins
+2|Wie heißt die Serie über einen Chemielehrer, der zum Drogenkoch wird?|Breaking Bad
+2|In welcher Serie kämpfen Adelshäuser um den Eisernen Thron?|Game of Thrones|Das Lied von Eis und Feuer
+2|Welcher Hobbit trägt den Ring nach Mordor?|Frodo|Frodo Beutlin;Frodo Baggins
+2|Welcher Zauberer begleitet die Gefährten in „Der Herr der Ringe“?|Gandalf
+1|Wer schrieb die Harry-Potter-Bücher?|J. K. Rowling|Rowling;Joanne K. Rowling
+2|Wer gründete Facebook?|Mark Zuckerberg|Zuckerberg
+2|Welche App hat einen Geist als Logo?|Snapchat
+1|Wie heißt die berühmte Puppe, deren Freund Ken heißt?|Barbie
+1|Wie heißt der Löwe, der in „Der König der Löwen“ König wird?|Simba
+2|Welcher Superheld kämpft mit dem Hammer Mjölnir?|Thor
+2|Wie heißt der Piraten-Captain aus „Fluch der Karibik“?|Jack Sparrow|Captain Jack Sparrow
+1|Welches Tier ist Sonic?|Igel|ein Igel
+2|In welchem Spiel sucht die Crew auf einem Raumschiff den Verräter („Impostor“)?|Among Us
+1|Wie heißt die Biene, deren bester Freund Willi ist?|Maja|Biene Maja
+1|Welche Farbe hat das Krümelmonster?|Blau
+3|Welcher Sänger hatte mit „Rocket Man“ einen Hit und ist für schrille Brillen bekannt?|Elton John
+2|Wie heißt der Cowboy aus „Toy Story“?|Woody|Sheriff Woody
+2|Wie heißt der Weltraum-Ranger aus „Toy Story“?|Buzz Lightyear|Buzz
+1|Welche Comic-Ente ist Dagobert Ducks Neffe?|Donald Duck|Donald
+2|Wie heißt das Pferd von Pippi Langstrumpf?|Kleiner Onkel|Onkel
+2|Wie heißt der Affe von Pippi Langstrumpf?|Herr Nilsson|Nilsson
+
+## essen
+1|Aus welchem Land stammt die Pizza?|Italien
+1|Aus welchem Land stammt Sushi?|Japan
+2|Aus welchem Getreide wird Bier meistens gebraut?|Gerste|Gerstenmalz;Malz
+2|Was ist die Hauptzutat von Guacamole?|Avocado
+2|Was ist die Hauptzutat von Hummus?|Kichererbsen|Kichererbse
+1|Aus welchen Früchten wird Wein gemacht?|Trauben|Weintrauben;Weinbeeren
+2|Welches Kraut ist die Hauptzutat von Pesto Genovese?|Basilikum
+1|Welche Nuss steckt in Nutella?|Haselnuss|Haselnüsse
+1|Woraus werden Pommes frites gemacht?|Kartoffeln|Kartoffel
+2|Wie heißt die kalte spanische Gemüsesuppe?|Gazpacho
+2|Wie heißt das spanische Reisgericht mit Safran?|Paella
+2|Aus welchem Land kommt der Gouda?|Niederlande|Holland
+3|Welcher Stoff macht Chilis scharf?|Capsaicin|Capsaicinoide;Capsaizin
+2|Wie heißt das italienische Dessert mit Mascarpone und Löffelbiskuits?|Tiramisu
+2|Aus welchem Gemüse wird Sauerkraut gemacht?|Weißkohl|Kohl;Weißkraut
+2|Welches ist das teuerste Gewürz der Welt?|Safran
+1|Welche Farbe hat eine reife Banane?|Gelb
+2|Woraus wird Tofu hergestellt?|Sojabohnen|Soja
+2|Aus welcher Pflanze wird Tequila gebrannt?|Agave|Blaue Agave
+2|Wie heißt Espresso mit viel aufgeschäumter Milch im hohen Glas?|Latte macchiato|Latte
+1|Aus welchem Land kommen Croissant und Baguette?|Frankreich
+1|Woraus wird Popcorn gemacht?|Mais
+2|Aus welcher Milch wird Mozzarella di Bufala gemacht?|Büffelmilch|Büffel;Wasserbüffelmilch
+1|Wie heißt die Ananas auf Englisch?|Pineapple
+2|Was mischt man in einem Radler zum Bier?|Zitronenlimonade|Limonade;Limo;Sprite
+2|Aus welcher Stadt stammt die Weißwurst?|München
+2|Welches Gemüse färbt Borschtsch rot?|Rote Bete|Rote Beete;Rote Rübe
+1|Wie heißt das Gericht aus verquirlten Eiern, die in der Pfanne gestockt werden?|Rührei|Omelett
+2|Woraus besteht Marzipan hauptsächlich?|Mandeln|Mandeln und Zucker
+2|Aus welchem Land stammt Pad Thai?|Thailand
+2|Wie heißt der ungarische Eintopf mit Paprika und Rindfleisch?|Gulasch|Gulaschsuppe
+1|Wie heißt das panierte Kalbfleisch aus Wien?|Wiener Schnitzel|Schnitzel
+2|Wie heißt das Gericht, bei dem man Brot in geschmolzenen Käse tunkt?|Käsefondue|Fondue
+2|Wie heißt das Schweizer Gericht aus geriebenen, gebratenen Kartoffeln?|Rösti
+2|Woraus wird Risotto gemacht?|Reis|Risottoreis
+2|Was ist die Hauptzutat von Falafel?|Kichererbsen|Saubohnen;Ackerbohnen;Bohnen
+1|Wie viele Kalorien hat ein Liter Wasser?|0|null;keine
+2|Aus welchem Obst wird Cidre gemacht?|Äpfel|Apfel
+3|Was ist Wasabi?|Japanischer Meerrettich|Meerrettich;Wasabi-Wurzel
+1|Wie heißt das Münchner Volksfest mit viel Bier?|Oktoberfest|Wiesn
+2|Wie heißt das italienische Nudelgericht mit Ei, Speck und Käse (ohne Sahne)?|Spaghetti Carbonara|Carbonara
+2|Aus welchem Land stammen Tacos?|Mexiko
+2|Was ist der Hauptbestandteil von Ketchup?|Tomaten|Tomate;Tomatenmark
+1|Welches Getränk wird aus Kakaobohnen gemacht – Kaffee oder Kakao?|Kakao|heiße Schokolade
+2|Wie nennt man einen Kaffee mit einem Schuss Milchschaum, der Name heißt „gefleckt“?|Macchiato|Espresso macchiato
+2|Was ist ein „Berliner“ beim Bäcker?|Ein Krapfen|Krapfen;Pfannkuchen;Kreppel;Berliner Pfannkuchen
+
+## sprache
+1|Was ist das Gegenteil von „heiß“?|Kalt
+1|Wie viele Buchstaben hat das Alphabet ohne Umlaute und ß?|26
+1|Was heißt „Danke“ auf Spanisch?|Gracias
+1|Was heißt „Danke“ auf Italienisch?|Grazie
+2|Was heißt „Hund“ auf Französisch?|Chien
+1|Was heißt „Katze“ auf Englisch?|Cat
+2|Wie lautet die Mehrzahl von „Kaktus“?|Kakteen|Kaktusse
+2|Wie lautet die Mehrzahl von „Globus“?|Globen|Globusse
+3|Wie lautet die Mehrzahl von „Atlas“ (das Kartenbuch)?|Atlanten|Atlasse
+1|Was ist das Gegenteil von „Ebbe“?|Flut
+1|Welcher Artikel gehört zu „Butter“?|die
+2|Wie nennt man ein Wort, das rückwärts gelesen gleich bleibt, wie „Anna“?|Palindrom
+2|Wie nennt man Wörter mit gleicher Bedeutung?|Synonyme|Synonym
+3|Wie nennt man Wörter mit gegenteiliger Bedeutung?|Antonyme|Antonym;Gegenwörter
+2|Welche Sprache spricht man in Brasilien?|Portugiesisch
+1|Welche Sprache spricht man in Mexiko hauptsächlich?|Spanisch
+2|Wie viele Landessprachen hat die Schweiz?|4|vier
+2|Welcher Buchstabe kommt in deutschen Texten am häufigsten vor?|E
+1|Steigere „gut“: gut, besser, …?|am besten|beste;best
+2|Wer schrieb „Faust“?|Johann Wolfgang von Goethe|Goethe
+2|Wer schrieb „Die Räuber“ und „Wilhelm Tell“?|Friedrich Schiller|Schiller
+1|In welchem Märchen trifft ein Mädchen mit roter Kappe den Wolf?|Rotkäppchen
+1|Welche Brüder sammelten berühmte deutsche Märchen?|Brüder Grimm|Grimm;Gebrüder Grimm
+1|Welches Märchenmädchen lebt bei den sieben Zwergen?|Schneewittchen
+1|Was bedeutet das englische Wort „bridge“?|Brücke
+2|Was bedeutet das englische Wort „handy“ auf Deutsch?|praktisch|handlich;nützlich
+1|Was bedeutet „Bon appétit“?|Guten Appetit
+1|Welches Satzzeichen steht am Ende einer Frage?|Fragezeichen
+2|Wie nennt man ein „Tuwort“ in der Grammatik?|Verb|Zeitwort;Tätigkeitswort
+2|Wie nennt man ein „Wiewort“ in der Grammatik?|Adjektiv|Eigenschaftswort
+2|Welcher Ritter kämpft in einem spanischen Roman gegen Windmühlen?|Don Quijote|Don Quixote;Don Quichotte
+2|Was heißt „Auf Wiedersehen“ auf Italienisch?|Arrivederci|Ciao
+2|Wie heißt „Kindergarten“ auf Englisch?|Kindergarten|preschool;nursery school
+2|Wie viele „h“ stecken im Wort „Rhythmus“?|2|zwei
+1|Wie viele Silben hat das Wort „Banane“?|3|drei
+2|Wer schrieb „Romeo und Julia“?|William Shakespeare|Shakespeare
+1|Was heißt „Schmetterling“ auf Englisch?|Butterfly
+2|Wie lautet die Mehrzahl von „Pizza“?|Pizzas|Pizzen
+1|Was heißt „Hallo“ auf Spanisch?|Hola
+2|Was heißt „Ja“ auf Russisch?|Da
+2|Wie nennt man ein Namenwort in der Grammatik?|Nomen|Substantiv;Hauptwort;Namenwort
+1|Was ist das Gegenteil von „laut“?|Leise
+2|Was bedeutet das englische Wort „become“ auf Deutsch?|werden
+2|Was bedeutet das englische Wort „gift“?|Geschenk
+2|Wie heißt die Vergangenheit von „ich gehe“ (Präteritum)?|ich ging|ging
+2|Was ist das Gegenteil von „Anfang“?|Ende
+2|Wie viele Wörter hat der Satz „Ich bin müde.“?|3|drei
+
+## mathe
+1|Wie viel ist 7 mal 8?|56
+1|Wie viel ist 12 mal 12?|144
+1|Wie viel ist 9 mal 7?|63
+1|Wie viel ist 15 plus 27?|42
+1|Wie viel ist 100 geteilt durch 4?|25
+1|Wie viel ist 13 mal 3?|39
+2|Was ist die Wurzel aus 81?|9|neun
+2|Was ist die Wurzel aus 144?|12|zwölf
+3|Wie viel ist 2 hoch 10?|1024
+2|Wie viel ist 3 hoch 3?|27
+1|Wie viele Seiten hat ein Sechseck?|6|sechs
+2|Wie viele Ecken hat ein Würfel?|8|acht
+2|Wie viele Kanten hat ein Würfel?|12|zwölf
+1|Wie viel Grad hat ein rechter Winkel?|90|90 Grad
+2|Wie groß ist die Winkelsumme im Dreieck?|180 Grad|180
+2|Wie viel Grad hat ein voller Kreis?|360|360 Grad
+1|Wie lauten die ersten drei Ziffern der Kreiszahl Pi?|3,14|3.14;314
+2|Wie viele Minuten hat ein Tag?|1440
+2|Wie viele Sekunden hat eine Stunde?|3600
+1|Wie viele Tage hat ein Schaltjahr?|366
+1|Wie viele Wochen hat ein Jahr ungefähr?|52
+1|Wie viel sind 25 Prozent von 200?|50
+2|Wie viel sind 10 Prozent von 350?|35
+2|Welche ist die kleinste Primzahl?|2|zwei
+2|Ist 1 eine Primzahl?|Nein
+2|Wie viele Nullen hat eine Million?|6|sechs
+2|Wie viele Nullen hat eine Milliarde?|9|neun
+2|Wie schreibt man 50 in römischen Ziffern?|L
+1|Welche Zahl ist das römische X?|10|zehn
+2|Welche Zahl schreibt man römisch als MM?|2000
+2|Was ist die Hälfte von einem Viertel?|ein Achtel|1/8;0,125;Achtel
+1|Wie viele Zentimeter hat ein Meter?|100|hundert
+1|Wie viele Gramm hat ein Kilogramm?|1000|tausend
+1|Wie viele Milliliter hat ein Liter?|1000|tausend
+2|Wie viel ist 1000 minus 7?|993
+2|Wie viel ist 17 mal 4?|68
+3|Wie viel ist 6 Fakultät (6!)?|720
+1|Wie geht die Reihe weiter: 2, 4, 8, 16, …?|32
+2|Wie geht die Reihe weiter: 1, 1, 2, 3, 5, 8, …?|13
+1|Wie heißt ein Viereck mit vier gleich langen Seiten und vier rechten Winkeln?|Quadrat
+2|Wie berechnet man die Fläche eines Rechtecks?|Länge mal Breite|a mal b;a*b;Länge x Breite;Seite mal Seite
+1|Wie viele Stück sind ein Dutzend?|12|zwölf
+2|Wie viele Stunden haben drei Tage?|72
+2|Wie viel ist 0,5 plus 0,25?|0,75|3/4;drei Viertel;dreiviertel
+2|Wie viel ist 11 mal 11?|121
+2|Wie viel ist minus 5 mal minus 4?|20|plus 20;+20
+1|Wie viele Monate haben 28 Tage?|Alle|12;zwölf;alle zwölf
+2|Wie viel ist ein Drittel von 90?|30
+2|Wie viel ist 8 mal 125?|1000|tausend
+1|Wie viele Seiten hat ein Dreieck?|3|drei
+2|Wie viel ist das Doppelte von 3,5?|7|sieben

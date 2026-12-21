@@ -1,0 +1,15 @@
+# Render-Blueprint für das Partyspiel "Wer fliegt?"
+services:
+  - type: web
+    name: wer-fliegt
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: node server/index.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: EDITOR_PASSWORD
+        generateValue: true

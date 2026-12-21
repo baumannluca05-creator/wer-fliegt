@@ -1,0 +1,32 @@
+{
+  "name": "wer-fliegt",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wer fliegt? – Eliminierungs-Quiz für Partys und Streams (Host, Game Screen, Handys)",
+  "type": "module",
+  "scripts": {
+    "start": "npm run build && node server/index.js",
+    "serve": "node server/index.js",
+    "build": "vite build",
+    "dev": "concurrently -k -n server,client \"node --watch server/index.js\" \"vite\"",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "@fontsource/anton": "^5.1.0",
+    "@fontsource/inter": "^5.1.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "socket.io-client": "^4.8.1",
+    "vite": "^6.0.7"
+  }
+}

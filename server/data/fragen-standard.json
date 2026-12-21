@@ -1,0 +1,3615 @@
+[
+ {
+  "id": "geo-001",
+  "q": "Wie heißt die Hauptstadt von Frankreich?",
+  "a": "Paris",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-002",
+  "q": "Wie heißt die Hauptstadt von Italien?",
+  "a": "Rom",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-003",
+  "q": "Wie heißt die Hauptstadt von Spanien?",
+  "a": "Madrid",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-004",
+  "q": "Wie heißt die Hauptstadt von Österreich?",
+  "a": "Wien",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-005",
+  "q": "Wie heißt die Hauptstadt von Deutschland?",
+  "a": "Berlin",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-006",
+  "q": "Wie heißt die Hauptstadt der Schweiz?",
+  "a": "Bern",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-007",
+  "q": "Wie heißt die Hauptstadt von Australien?",
+  "a": "Canberra",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-008",
+  "q": "Wie heißt die Hauptstadt von Kanada?",
+  "a": "Ottawa",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-009",
+  "q": "Wie heißt die Hauptstadt von Japan?",
+  "a": "Tokio",
+  "alt": [
+   "Tokyo"
+  ],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-010",
+  "q": "Wie heißt die Hauptstadt der Türkei?",
+  "a": "Ankara",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-011",
+  "q": "Wie heißt die Hauptstadt von Brasilien?",
+  "a": "Brasília",
+  "alt": [
+   "Brasilia"
+  ],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-012",
+  "q": "Wie heißt die Hauptstadt von Norwegen?",
+  "a": "Oslo",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-013",
+  "q": "Wie heißt die Hauptstadt von Portugal?",
+  "a": "Lissabon",
+  "alt": [
+   "Lisboa"
+  ],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-014",
+  "q": "Wie heißt die Hauptstadt von Neuseeland?",
+  "a": "Wellington",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-015",
+  "q": "Wie heißt die Hauptstadt von Kroatien?",
+  "a": "Zagreb",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-016",
+  "q": "Welcher Fluss fließt durch Köln?",
+  "a": "Rhein",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-017",
+  "q": "Welcher Fluss fließt durch Hamburg?",
+  "a": "Elbe",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-018",
+  "q": "Welcher Fluss fließt durch Wien, Budapest und Belgrad?",
+  "a": "Donau",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-019",
+  "q": "An welchem Fluss liegt Frankfurt am Main?",
+  "a": "Main",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-020",
+  "q": "Wie heißt der längste Fluss Afrikas?",
+  "a": "Nil",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-021",
+  "q": "Wie heißt der höchste Berg Deutschlands?",
+  "a": "Zugspitze",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-022",
+  "q": "Wie heißt der höchste Berg der Erde?",
+  "a": "Mount Everest",
+  "alt": [
+   "Everest",
+   "Chomolungma"
+  ],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-023",
+  "q": "Auf welchem Kontinent liegt Ägypten?",
+  "a": "Afrika",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-024",
+  "q": "Wie viele Bundesländer hat Deutschland?",
+  "a": "16",
+  "alt": [
+   "sechzehn"
+  ],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-025",
+  "q": "Welches ist das flächenmäßig größte deutsche Bundesland?",
+  "a": "Bayern",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-026",
+  "q": "Welches ist das flächenmäßig kleinste deutsche Bundesland?",
+  "a": "Bremen",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-027",
+  "q": "Wie heißt die Landeshauptstadt von Bayern?",
+  "a": "München",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-028",
+  "q": "Wie heißt die Landeshauptstadt von Nordrhein-Westfalen?",
+  "a": "Düsseldorf",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-029",
+  "q": "Wie heißt die Landeshauptstadt von Niedersachsen?",
+  "a": "Hannover",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-030",
+  "q": "Wie heißt die Landeshauptstadt von Sachsen?",
+  "a": "Dresden",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-031",
+  "q": "Wie heißt die Landeshauptstadt von Hessen?",
+  "a": "Wiesbaden",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-032",
+  "q": "Wie heißt die Landeshauptstadt von Baden-Württemberg?",
+  "a": "Stuttgart",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-033",
+  "q": "Welches Land hat die Form eines Stiefels?",
+  "a": "Italien",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-034",
+  "q": "Wie heißt der größte Ozean der Erde?",
+  "a": "Pazifik",
+  "alt": [
+   "Pazifischer Ozean",
+   "Stiller Ozean"
+  ],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-035",
+  "q": "Welches ist das flächenmäßig größte Land der Erde?",
+  "a": "Russland",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-036",
+  "q": "In welchem Land liegt Machu Picchu?",
+  "a": "Peru",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-037",
+  "q": "In welcher Stadt steht das Brandenburger Tor?",
+  "a": "Berlin",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-038",
+  "q": "In welcher Stadt steht das Kolosseum?",
+  "a": "Rom",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-039",
+  "q": "An welches Meer grenzt Mecklenburg-Vorpommern?",
+  "a": "Ostsee",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-040",
+  "q": "Wie heißt der größte See, der komplett in Deutschland liegt?",
+  "a": "Müritz",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 3
+ },
+ {
+  "id": "geo-041",
+  "q": "Wie heißt die größte Insel Deutschlands?",
+  "a": "Rügen",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-042",
+  "q": "Wie heißt die größte Wüste Afrikas?",
+  "a": "Sahara",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-043",
+  "q": "Welches Land hat die meisten Einwohner der Welt (Stand 2025)?",
+  "a": "Indien",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-044",
+  "q": "In welchem Land stehen die Pyramiden von Gizeh?",
+  "a": "Ägypten",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-045",
+  "q": "Welche Stadt nennt man auch „Big Apple“?",
+  "a": "New York",
+  "alt": [
+   "New York City",
+   "NYC"
+  ],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-046",
+  "q": "Welcher US-Bundesstaat ist flächenmäßig der größte?",
+  "a": "Alaska",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-047",
+  "q": "Welches Gebirge gilt als Grenze zwischen Europa und Asien?",
+  "a": "Ural",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-048",
+  "q": "In welchem Land liegt die Stadt Krakau?",
+  "a": "Polen",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-049",
+  "q": "Wie heißt das kleinste Land der Welt?",
+  "a": "Vatikanstadt",
+  "alt": [
+   "Vatikan"
+  ],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-050",
+  "q": "Zu welchem Land gehören die Kanarischen Inseln?",
+  "a": "Spanien",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-051",
+  "q": "Welches Nachbarland Deutschlands beginnt mit „D“?",
+  "a": "Dänemark",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-052",
+  "q": "Welches Land liegt zwischen Spanien und Frankreich in den Pyrenäen?",
+  "a": "Andorra",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-053",
+  "q": "Auf welcher Insel liegt die Stadt Palma?",
+  "a": "Mallorca",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-054",
+  "q": "In welchem Land liegt Amsterdam?",
+  "a": "Niederlande",
+  "alt": [
+   "Holland"
+  ],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "geo-055",
+  "q": "Welche Stadt ist die größte Deutschlands?",
+  "a": "Berlin",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 1
+ },
+ {
+  "id": "geo-056",
+  "q": "Welche Stadt ist die zweitgrößte Deutschlands?",
+  "a": "Hamburg",
+  "alt": [],
+  "cat": "geografie",
+  "diff": 2
+ },
+ {
+  "id": "ges-001",
+  "q": "In welchem Jahr fiel die Berliner Mauer?",
+  "a": "1989",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-002",
+  "q": "In welchem Jahr wurde Deutschland wiedervereinigt?",
+  "a": "1990",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-003",
+  "q": "An welchem Datum ist der Tag der Deutschen Einheit?",
+  "a": "3. Oktober",
+  "alt": [
+   "03.10.",
+   "3.10.",
+   "3. Oktober 1990"
+  ],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-004",
+  "q": "In welchem Jahr begann der Zweite Weltkrieg?",
+  "a": "1939",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-005",
+  "q": "In welchem Jahr endete der Zweite Weltkrieg?",
+  "a": "1945",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-006",
+  "q": "In welchem Jahr begann der Erste Weltkrieg?",
+  "a": "1914",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-007",
+  "q": "Wer war der erste Bundeskanzler der Bundesrepublik?",
+  "a": "Konrad Adenauer",
+  "alt": [
+   "Adenauer"
+  ],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-008",
+  "q": "Welcher Kanzler regierte von 1982 bis 1998?",
+  "a": "Helmut Kohl",
+  "alt": [
+   "Kohl"
+  ],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-009",
+  "q": "Wer war die erste Bundeskanzlerin Deutschlands?",
+  "a": "Angela Merkel",
+  "alt": [
+   "Merkel"
+  ],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-010",
+  "q": "Wer segelte 1492 im Auftrag Spaniens nach Amerika?",
+  "a": "Christoph Kolumbus",
+  "alt": [
+   "Kolumbus",
+   "Columbus"
+  ],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-011",
+  "q": "In welchem Jahr landeten erstmals Menschen auf dem Mond?",
+  "a": "1969",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-012",
+  "q": "Wer betrat als erster Mensch den Mond?",
+  "a": "Neil Armstrong",
+  "alt": [
+   "Armstrong"
+  ],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-013",
+  "q": "Wer war der erste Mensch im Weltall?",
+  "a": "Juri Gagarin",
+  "alt": [
+   "Gagarin",
+   "Yuri Gagarin"
+  ],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-014",
+  "q": "Wer erfand in Europa den Buchdruck mit beweglichen Lettern?",
+  "a": "Johannes Gutenberg",
+  "alt": [
+   "Gutenberg"
+  ],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-015",
+  "q": "Wer veröffentlichte 1517 die 95 Thesen?",
+  "a": "Martin Luther",
+  "alt": [
+   "Luther"
+  ],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-016",
+  "q": "Welcher französische Kaiser verlor 1815 die Schlacht bei Waterloo?",
+  "a": "Napoleon",
+  "alt": [
+   "Napoleon Bonaparte",
+   "Napoleon I."
+  ],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-017",
+  "q": "Welches Schiff sank 1912 nach einer Kollision mit einem Eisberg?",
+  "a": "Titanic",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-018",
+  "q": "In welcher Stadt wurde John F. Kennedy 1963 erschossen?",
+  "a": "Dallas",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-019",
+  "q": "Welche antike Stadt wurde 79 n. Chr. beim Ausbruch des Vesuvs verschüttet?",
+  "a": "Pompeji",
+  "alt": [
+   "Pompeii"
+  ],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-020",
+  "q": "Wer war der erste Präsident der USA?",
+  "a": "George Washington",
+  "alt": [
+   "Washington"
+  ],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-021",
+  "q": "Wer war der erste römische Kaiser?",
+  "a": "Augustus",
+  "alt": [
+   "Octavian",
+   "Oktavian"
+  ],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-022",
+  "q": "Wie hieß die ägyptische Königin, die mit Caesar und Marcus Antonius liiert war?",
+  "a": "Kleopatra",
+  "alt": [
+   "Cleopatra"
+  ],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-023",
+  "q": "Wie viele Jahre dauerte der Dreißigjährige Krieg?",
+  "a": "30",
+  "alt": [
+   "dreißig",
+   "30 Jahre"
+  ],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-024",
+  "q": "Wie viele Jahre dauerte der Hundertjährige Krieg?",
+  "a": "116",
+  "alt": [
+   "116 Jahre"
+  ],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-025",
+  "q": "In welchem Jahr begann die Französische Revolution?",
+  "a": "1789",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-026",
+  "q": "Wer war von 1971 bis 1989 SED-Chef und Staatsführer der DDR?",
+  "a": "Erich Honecker",
+  "alt": [
+   "Honecker"
+  ],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-027",
+  "q": "Welche Stadt war bis 1990 Hauptstadt der Bundesrepublik?",
+  "a": "Bonn",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-028",
+  "q": "Welches Land schenkte den USA die Freiheitsstatue?",
+  "a": "Frankreich",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-029",
+  "q": "Wie nennt man die nordischen Seefahrer, die um das Jahr 1000 Amerika erreichten?",
+  "a": "Wikinger",
+  "alt": [
+   "Normannen"
+  ],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-030",
+  "q": "Wie heißt das riesige Bauwerk, das China gegen Angreifer aus dem Norden schützen sollte?",
+  "a": "Chinesische Mauer",
+  "alt": [
+   "Große Mauer"
+  ],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-031",
+  "q": "Wessen Pharaonengrab wurde 1922 fast unberührt entdeckt?",
+  "a": "Tutanchamun",
+  "alt": [
+   "Tutenchamun",
+   "Tut-Ench-Amun"
+  ],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-032",
+  "q": "Wer malte die Mona Lisa?",
+  "a": "Leonardo da Vinci",
+  "alt": [
+   "da Vinci",
+   "Leonardo"
+  ],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-033",
+  "q": "Welcher US-Präsident wurde 1865 ermordet, kurz nach dem Ende des Bürgerkriegs?",
+  "a": "Abraham Lincoln",
+  "alt": [
+   "Lincoln"
+  ],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-034",
+  "q": "Gegen welche Stadt kämpfte Rom in den Punischen Kriegen?",
+  "a": "Karthago",
+  "alt": [
+   "Karthager"
+  ],
+  "cat": "geschichte",
+  "diff": 3
+ },
+ {
+  "id": "ges-035",
+  "q": "In welchem Jahr wurde die Bundesrepublik Deutschland gegründet?",
+  "a": "1949",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-036",
+  "q": "Welche Währung hatte Deutschland vor dem Euro?",
+  "a": "Deutsche Mark",
+  "alt": [
+   "D-Mark",
+   "Mark",
+   "DM"
+  ],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-037",
+  "q": "In welchem Jahr wurde der Euro als Bargeld eingeführt?",
+  "a": "2002",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-038",
+  "q": "Welcher Staat war im Kalten Krieg der große Gegenspieler der USA?",
+  "a": "Sowjetunion",
+  "alt": [
+   "UdSSR",
+   "SU"
+  ],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-039",
+  "q": "Welche Stadt wurde 1945 als erste von einer Atombombe getroffen?",
+  "a": "Hiroshima",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-040",
+  "q": "Welcher griechische Dichter soll die „Ilias“ und die „Odyssee“ verfasst haben?",
+  "a": "Homer",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-041",
+  "q": "Wer war von 1952 bis 2022 Königin des Vereinigten Königreichs?",
+  "a": "Elisabeth II.",
+  "alt": [
+   "Elizabeth II",
+   "Queen Elizabeth",
+   "Elisabeth",
+   "Elizabeth"
+  ],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-042",
+  "q": "Wie viele Tiere jeder Art nahm Mose mit auf die Arche?",
+  "a": "Keine – das war Noah",
+  "alt": [
+   "keine",
+   "null",
+   "Noah"
+  ],
+  "cat": "geschichte",
+  "diff": 1
+ },
+ {
+  "id": "ges-043",
+  "q": "Welcher Wissenschaftler entwickelte die Evolutionstheorie mit der „natürlichen Selektion“?",
+  "a": "Charles Darwin",
+  "alt": [
+   "Darwin"
+  ],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-044",
+  "q": "Wie hieß der italienische Seefahrer, nach dem Amerika benannt wurde?",
+  "a": "Amerigo Vespucci",
+  "alt": [
+   "Vespucci"
+  ],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-045",
+  "q": "In welcher Stadt steht der Schiefe Turm?",
+  "a": "Pisa",
+  "alt": [],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-046",
+  "q": "Wie hieß das Weltreich, dessen Hauptstadt Rom war?",
+  "a": "Römisches Reich",
+  "alt": [
+   "Römer",
+   "Imperium Romanum"
+  ],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "ges-047",
+  "q": "Welcher König baute das Schloss Neuschwanstein?",
+  "a": "Ludwig II.",
+  "alt": [
+   "Ludwig II",
+   "Ludwig der Zweite",
+   "König Ludwig"
+  ],
+  "cat": "geschichte",
+  "diff": 2
+ },
+ {
+  "id": "nat-001",
+  "q": "Wie viele Beine hat eine Spinne?",
+  "a": "8",
+  "alt": [
+   "acht"
+  ],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-002",
+  "q": "Wie viele Beine hat ein Insekt?",
+  "a": "6",
+  "alt": [
+   "sechs"
+  ],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-003",
+  "q": "Welcher Planet ist der Sonne am nächsten?",
+  "a": "Merkur",
+  "alt": [],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-004",
+  "q": "Welcher Planet ist der größte unseres Sonnensystems?",
+  "a": "Jupiter",
+  "alt": [],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-005",
+  "q": "Welcher Planet wird „der Rote Planet“ genannt?",
+  "a": "Mars",
+  "alt": [],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-006",
+  "q": "Wie viele Planeten hat unser Sonnensystem?",
+  "a": "8",
+  "alt": [
+   "acht"
+  ],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-007",
+  "q": "Welcher Planet hat die auffälligsten Ringe?",
+  "a": "Saturn",
+  "alt": [],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-008",
+  "q": "Welches chemische Symbol hat Gold?",
+  "a": "Au",
+  "alt": [],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-009",
+  "q": "Welches chemische Symbol hat Eisen?",
+  "a": "Fe",
+  "alt": [],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-010",
+  "q": "Welches Element hat das chemische Symbol O?",
+  "a": "Sauerstoff",
+  "alt": [],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-011",
+  "q": "Welches Element hat das chemische Symbol Na?",
+  "a": "Natrium",
+  "alt": [],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-012",
+  "q": "Wie lautet die chemische Formel von Wasser?",
+  "a": "H2O",
+  "alt": [
+   "H₂O"
+  ],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-013",
+  "q": "Bei wie viel Grad Celsius kocht Wasser auf Meereshöhe?",
+  "a": "100",
+  "alt": [
+   "100 Grad"
+  ],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-014",
+  "q": "Bei wie viel Grad Celsius gefriert Wasser?",
+  "a": "0",
+  "alt": [
+   "null",
+   "0 Grad"
+  ],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-015",
+  "q": "Welches ist das größte Organ des Menschen?",
+  "a": "Haut",
+  "alt": [],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-016",
+  "q": "Wie viele Knochen hat ein erwachsener Mensch ungefähr?",
+  "a": "206",
+  "alt": [],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-017",
+  "q": "Wie viele Zähne hat ein Erwachsener normalerweise inklusive Weisheitszähnen?",
+  "a": "32",
+  "alt": [],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-018",
+  "q": "Welches Gas nehmen Pflanzen bei der Fotosynthese auf?",
+  "a": "Kohlendioxid",
+  "alt": [
+   "CO2",
+   "Kohlenstoffdioxid"
+  ],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-019",
+  "q": "Welches Gas macht den größten Teil der Luft aus?",
+  "a": "Stickstoff",
+  "alt": [],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-020",
+  "q": "Welches ist das größte Tier der Erde?",
+  "a": "Blauwal",
+  "alt": [],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-021",
+  "q": "Welches ist das schnellste Landtier?",
+  "a": "Gepard",
+  "alt": [],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-022",
+  "q": "Wie heißt der Stern im Zentrum unseres Sonnensystems?",
+  "a": "Sonne",
+  "alt": [],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-023",
+  "q": "Wie lange braucht das Sonnenlicht ungefähr bis zur Erde?",
+  "a": "8 Minuten",
+  "alt": [
+   "acht Minuten",
+   "8 min",
+   "8"
+  ],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "nat-024",
+  "q": "Wer entwickelte die Relativitätstheorie?",
+  "a": "Albert Einstein",
+  "alt": [
+   "Einstein"
+  ],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-025",
+  "q": "Wer entdeckte 1928 das Penicillin?",
+  "a": "Alexander Fleming",
+  "alt": [
+   "Fleming"
+  ],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "nat-026",
+  "q": "Wie heißt die Einheit der elektrischen Spannung?",
+  "a": "Volt",
+  "alt": [],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-027",
+  "q": "Wie heißt die Einheit der Kraft?",
+  "a": "Newton",
+  "alt": [],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "nat-028",
+  "q": "Welches ist das größte Landtier?",
+  "a": "Afrikanischer Elefant",
+  "alt": [
+   "Elefant"
+  ],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-029",
+  "q": "Welche Farbe entsteht, wenn man Blau und Gelb mischt?",
+  "a": "Grün",
+  "alt": [],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-030",
+  "q": "Wie viele Farben hat ein Regenbogen traditionell?",
+  "a": "7",
+  "alt": [
+   "sieben"
+  ],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-031",
+  "q": "Wie heißt der natürliche Begleiter der Erde am Nachthimmel?",
+  "a": "Mond",
+  "alt": [],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-032",
+  "q": "Welche Schicht der Atmosphäre schützt uns vor UV-Strahlung?",
+  "a": "Ozonschicht",
+  "alt": [
+   "Ozon"
+  ],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-033",
+  "q": "Wie viele Chromosomen hat ein Mensch normalerweise?",
+  "a": "46",
+  "alt": [],
+  "cat": "natur",
+  "diff": 3
+ },
+ {
+  "id": "nat-034",
+  "q": "Welches Metall ist bei Raumtemperatur flüssig?",
+  "a": "Quecksilber",
+  "alt": [],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-035",
+  "q": "Welcher Vogel kann als einziger auch rückwärts fliegen?",
+  "a": "Kolibri",
+  "alt": [],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-036",
+  "q": "Welches dieser Tiere ist ein Säugetier: Hai, Delfin oder Thunfisch?",
+  "a": "Delfin",
+  "alt": [
+   "Delphin"
+  ],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-037",
+  "q": "Wie heißen die Jungtiere von Kühen?",
+  "a": "Kälber",
+  "alt": [
+   "Kalb"
+  ],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-038",
+  "q": "Wie viele Magenabschnitte hat eine Kuh?",
+  "a": "4",
+  "alt": [
+   "vier"
+  ],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-039",
+  "q": "Wie heißt die Wissenschaft von den Sternen und dem Weltall?",
+  "a": "Astronomie",
+  "alt": [],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-040",
+  "q": "Wie heißen die Blutgefäße, die Blut vom Herzen wegführen?",
+  "a": "Arterien",
+  "alt": [
+   "Arterie",
+   "Schlagadern",
+   "Schlagader"
+  ],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-041",
+  "q": "Was stellen Bienen aus Nektar her?",
+  "a": "Honig",
+  "alt": [],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-042",
+  "q": "Wie heißt der Vorgang, bei dem Pflanzen mit Licht Zucker herstellen?",
+  "a": "Fotosynthese",
+  "alt": [
+   "Photosynthese"
+  ],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-043",
+  "q": "Welches Organ filtert das Blut und bildet Urin?",
+  "a": "Niere",
+  "alt": [
+   "Nieren"
+  ],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-044",
+  "q": "Welches ist das härteste natürliche Mineral?",
+  "a": "Diamant",
+  "alt": [],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-045",
+  "q": "Was wiegt mehr: ein Kilo Federn oder ein Kilo Eisen?",
+  "a": "Gleich viel",
+  "alt": [
+   "beides gleich",
+   "gleich",
+   "keins"
+  ],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-046",
+  "q": "Welche Farbe hat ein Schimmel (das Pferd)?",
+  "a": "Weiß",
+  "alt": [],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-047",
+  "q": "Wie heißt das kleinste Teilchen eines chemischen Elements?",
+  "a": "Atom",
+  "alt": [],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-048",
+  "q": "Wie nennt man Tiere, die nur Pflanzen fressen?",
+  "a": "Pflanzenfresser",
+  "alt": [
+   "Herbivoren"
+  ],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-049",
+  "q": "Wie viele Arme hat ein Krake?",
+  "a": "8",
+  "alt": [
+   "acht"
+  ],
+  "cat": "natur",
+  "diff": 1
+ },
+ {
+  "id": "nat-050",
+  "q": "Was ist ein Wal: ein Fisch oder ein Säugetier?",
+  "a": "Säugetier",
+  "alt": [],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-051",
+  "q": "Wie heißt das Organ, mit dem Fische atmen?",
+  "a": "Kiemen",
+  "alt": [
+   "Kieme"
+  ],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "nat-052",
+  "q": "Welches Tier ist das Wappentier Australiens neben dem Emu?",
+  "a": "Känguru",
+  "alt": [],
+  "cat": "natur",
+  "diff": 2
+ },
+ {
+  "id": "spo-001",
+  "q": "Wie viele Spieler einer Mannschaft stehen beim Fußball auf dem Feld?",
+  "a": "11",
+  "alt": [
+   "elf"
+  ],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-002",
+  "q": "Wie viele Spieler pro Team stehen beim Basketball auf dem Feld?",
+  "a": "5",
+  "alt": [
+   "fünf"
+  ],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-003",
+  "q": "Wie viele Spieler pro Team stehen beim Volleyball auf dem Feld?",
+  "a": "6",
+  "alt": [
+   "sechs"
+  ],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-004",
+  "q": "Wie viele Spieler pro Team stehen beim Handball auf dem Feld (mit Torwart)?",
+  "a": "7",
+  "alt": [
+   "sieben"
+  ],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-005",
+  "q": "Wie oft wurde die deutsche Männer-Nationalmannschaft Fußball-Weltmeister?",
+  "a": "4",
+  "alt": [
+   "vier",
+   "viermal"
+  ],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-006",
+  "q": "In welchem Jahr wurde Deutschland zuletzt Fußball-Weltmeister?",
+  "a": "2014",
+  "alt": [],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-007",
+  "q": "In welchem Land fand die Fußball-WM 2014 statt?",
+  "a": "Brasilien",
+  "alt": [],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-008",
+  "q": "Wie lange dauert ein Fußballspiel regulär (ohne Nachspielzeit)?",
+  "a": "90 Minuten",
+  "alt": [
+   "90"
+  ],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-009",
+  "q": "Wie viele Ringe hat das olympische Symbol?",
+  "a": "5",
+  "alt": [
+   "fünf"
+  ],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-010",
+  "q": "Wie lang ist ein Marathon?",
+  "a": "42,195 Kilometer",
+  "alt": [
+   "42 km",
+   "42",
+   "42,195",
+   "42,2 km"
+  ],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-011",
+  "q": "In welcher Sportart gibt es ein „Hole-in-One“?",
+  "a": "Golf",
+  "alt": [],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-012",
+  "q": "In welcher Sportart gibt es „Strike“ und „Spare“?",
+  "a": "Bowling",
+  "alt": [
+   "Kegeln"
+  ],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-013",
+  "q": "Welche Karte zeigt der Schiedsrichter beim Platzverweis im Fußball?",
+  "a": "Rote Karte",
+  "alt": [
+   "Rot"
+  ],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-014",
+  "q": "Wie viele Punkte gibt ein Touchdown im American Football?",
+  "a": "6",
+  "alt": [
+   "sechs"
+  ],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-015",
+  "q": "Wie heißt das berühmte Rasen-Tennisturnier in London?",
+  "a": "Wimbledon",
+  "alt": [],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-016",
+  "q": "Welcher Münchner Verein hat die meisten deutschen Meistertitel?",
+  "a": "FC Bayern München",
+  "alt": [
+   "Bayern",
+   "FC Bayern",
+   "Bayern München"
+  ],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-017",
+  "q": "Wie viele Felder hat ein Schachbrett?",
+  "a": "64",
+  "alt": [],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-018",
+  "q": "Welche Schachfigur zieht nur diagonal?",
+  "a": "Läufer",
+  "alt": [],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-019",
+  "q": "Wie nennt man im Tennis den Spielstand 40:40?",
+  "a": "Einstand",
+  "alt": [
+   "Deuce"
+  ],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-020",
+  "q": "Wie viele Minuten dauert ein Drittel im Eishockey?",
+  "a": "20",
+  "alt": [],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-021",
+  "q": "Mit welchem Spielgerät wird Eishockey gespielt?",
+  "a": "Puck",
+  "alt": [
+   "Scheibe"
+  ],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-022",
+  "q": "In welcher deutschen Stadt fanden 1972 Olympische Sommerspiele statt?",
+  "a": "München",
+  "alt": [],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-023",
+  "q": "In welcher Stadt finden die Olympischen Sommerspiele 2028 statt?",
+  "a": "Los Angeles",
+  "alt": [
+   "LA"
+  ],
+  "cat": "sport",
+  "diff": 3
+ },
+ {
+  "id": "spo-024",
+  "q": "Wie viele Löcher hat ein normaler Golfplatz?",
+  "a": "18",
+  "alt": [],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-025",
+  "q": "Welcher deutsche Formel-1-Fahrer wurde siebenmal Weltmeister?",
+  "a": "Michael Schumacher",
+  "alt": [
+   "Schumacher"
+  ],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-026",
+  "q": "Wie oft wurde Sebastian Vettel Formel-1-Weltmeister?",
+  "a": "4",
+  "alt": [
+   "vier",
+   "viermal"
+  ],
+  "cat": "sport",
+  "diff": 3
+ },
+ {
+  "id": "spo-027",
+  "q": "Wie nennt man drei Tore eines Spielers in einem Spiel?",
+  "a": "Hattrick",
+  "alt": [
+   "Hat-Trick"
+  ],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-028",
+  "q": "Wie viele Punkte zählt ein Wurf von hinter der Dreierlinie im Basketball?",
+  "a": "3",
+  "alt": [
+   "drei"
+  ],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-029",
+  "q": "Wie heißt die höchste deutsche Fußballliga?",
+  "a": "Bundesliga",
+  "alt": [
+   "1. Bundesliga"
+  ],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-030",
+  "q": "Aus welchem Land kommt die Kampfsportart Judo?",
+  "a": "Japan",
+  "alt": [],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-031",
+  "q": "Wie viele Pins stehen beim Bowling?",
+  "a": "10",
+  "alt": [
+   "zehn"
+  ],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-032",
+  "q": "Wie heißt das berühmteste Radrennen Frankreichs?",
+  "a": "Tour de France",
+  "alt": [],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-033",
+  "q": "Wie hoch hängt ein Basketballkorb?",
+  "a": "3,05 Meter",
+  "alt": [
+   "3,05",
+   "3,05 m",
+   "3 Meter"
+  ],
+  "cat": "sport",
+  "diff": 3
+ },
+ {
+  "id": "spo-034",
+  "q": "Welcher 17-jährige Deutsche gewann 1985 Wimbledon?",
+  "a": "Boris Becker",
+  "alt": [
+   "Becker"
+  ],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-035",
+  "q": "Für welches Land spielt Lionel Messi?",
+  "a": "Argentinien",
+  "alt": [],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-036",
+  "q": "Bei welchem Verein spielte Cristiano Ronaldo vor seinem Wechsel zu Real Madrid 2009?",
+  "a": "Manchester United",
+  "alt": [
+   "ManU",
+   "Man United",
+   "Manchester"
+  ],
+  "cat": "sport",
+  "diff": 3
+ },
+ {
+  "id": "spo-037",
+  "q": "Wie viele Gewinnsätze braucht man im Herren-Einzel bei Grand-Slam-Turnieren?",
+  "a": "3",
+  "alt": [
+   "drei"
+  ],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-038",
+  "q": "In welcher Sportart wird der Stanley Cup vergeben?",
+  "a": "Eishockey",
+  "alt": [],
+  "cat": "sport",
+  "diff": 3
+ },
+ {
+  "id": "spo-039",
+  "q": "Welche Sportart kombiniert Schwimmen, Radfahren und Laufen?",
+  "a": "Triathlon",
+  "alt": [],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-040",
+  "q": "Wie lang ist ein olympisches Schwimmbecken?",
+  "a": "50 Meter",
+  "alt": [
+   "50",
+   "50 m"
+  ],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-041",
+  "q": "Zu welcher Sportart gehört der „Slam Dunk“?",
+  "a": "Basketball",
+  "alt": [],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-042",
+  "q": "Welches Land hat die meisten Fußball-WM-Titel?",
+  "a": "Brasilien",
+  "alt": [],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-043",
+  "q": "Wie viele Spieler stehen beim Eishockey pro Team auf dem Eis (mit Torwart)?",
+  "a": "6",
+  "alt": [
+   "sechs"
+  ],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-044",
+  "q": "In welcher Sportart gibt es einen „Bully“?",
+  "a": "Eishockey",
+  "alt": [
+   "Hockey",
+   "Feldhockey"
+  ],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "spo-045",
+  "q": "Wie heißt der Torwart-Bereich im Fußball, in dem er den Ball mit der Hand spielen darf?",
+  "a": "Strafraum",
+  "alt": [
+   "Sechzehner",
+   "Strafraum/16er"
+  ],
+  "cat": "sport",
+  "diff": 1
+ },
+ {
+  "id": "spo-046",
+  "q": "Wie viele Punkte bekommt man beim Darts maximal mit einem Wurf?",
+  "a": "60",
+  "alt": [],
+  "cat": "sport",
+  "diff": 2
+ },
+ {
+  "id": "pop-001",
+  "q": "Wie heißt der Zauberschüler mit der Blitznarbe?",
+  "a": "Harry Potter",
+  "alt": [
+   "Harry"
+  ],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-002",
+  "q": "Wie heißt die Zauberschule von Harry Potter?",
+  "a": "Hogwarts",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-003",
+  "q": "Wie heißt die berühmte Disney-Maus?",
+  "a": "Micky Maus",
+  "alt": [
+   "Mickey Mouse",
+   "Micky",
+   "Mickey"
+  ],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-004",
+  "q": "Wie heißt der gelbe Schwamm, der in einer Ananas unter dem Meer wohnt?",
+  "a": "SpongeBob",
+  "alt": [
+   "SpongeBob Schwammkopf"
+  ],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-005",
+  "q": "Wie heißt SpongeBobs bester Freund, ein Seestern?",
+  "a": "Patrick",
+  "alt": [
+   "Patrick Star"
+  ],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-006",
+  "q": "Welche Hautfarbe hat Shrek?",
+  "a": "Grün",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-007",
+  "q": "Wie heißt der kleine Clownfisch, der in einem Pixar-Film gesucht wird?",
+  "a": "Nemo",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-008",
+  "q": "Wie heißt die Königin mit Eiskräften in „Die Eiskönigin“?",
+  "a": "Elsa",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-009",
+  "q": "Wie heißt der Schneemann aus „Die Eiskönigin“?",
+  "a": "Olaf",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-010",
+  "q": "Welche Band sang „Yellow Submarine“?",
+  "a": "The Beatles",
+  "alt": [
+   "Beatles"
+  ],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-011",
+  "q": "Wer wird „King of Pop“ genannt?",
+  "a": "Michael Jackson",
+  "alt": [
+   "Jackson"
+  ],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-012",
+  "q": "Wie heißt der Bösewicht mit schwarzer Maske und Atemgeräusch in „Star Wars“?",
+  "a": "Darth Vader",
+  "alt": [
+   "Vader",
+   "Anakin Skywalker"
+  ],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-013",
+  "q": "Wie heißt der kleine grüne Jedi-Meister in „Star Wars“?",
+  "a": "Yoda",
+  "alt": [
+   "Meister Yoda"
+  ],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-014",
+  "q": "Welche Pille schluckt Neo in „Matrix“ – die rote oder die blaue?",
+  "a": "Die rote",
+  "alt": [
+   "rot",
+   "rote"
+  ],
+  "cat": "popkultur",
+  "diff": 3
+ },
+ {
+  "id": "pop-015",
+  "q": "Wie heißen die kleinen gelben Helfer aus „Ich – Einfach unverbesserlich“?",
+  "a": "Minions",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-016",
+  "q": "Welcher Marvel-Held wird zum grünen Riesen, wenn er wütend ist?",
+  "a": "Hulk",
+  "alt": [
+   "Bruce Banner"
+  ],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-017",
+  "q": "Wie lautet Batmans bürgerlicher Name?",
+  "a": "Bruce Wayne",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-018",
+  "q": "Wie lautet Spider-Mans bürgerlicher Name?",
+  "a": "Peter Parker",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-019",
+  "q": "In welcher Stadt wohnen die Simpsons?",
+  "a": "Springfield",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-020",
+  "q": "Wie heißt der Vater der Simpsons?",
+  "a": "Homer",
+  "alt": [
+   "Homer Simpson"
+  ],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-021",
+  "q": "Wie heißt das gelbe Elektro-Pokémon, das Ash begleitet?",
+  "a": "Pikachu",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-022",
+  "q": "Wie heißt der Nintendo-Klempner mit roter Mütze?",
+  "a": "Mario",
+  "alt": [
+   "Super Mario"
+  ],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-023",
+  "q": "Wie heißt Marios Bruder?",
+  "a": "Luigi",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-024",
+  "q": "Wie heißt die Prinzessin, die Mario immer wieder rettet?",
+  "a": "Peach",
+  "alt": [
+   "Prinzessin Peach"
+  ],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-025",
+  "q": "Welches Klötzchen-Spiel ist das meistverkaufte Videospiel aller Zeiten?",
+  "a": "Minecraft",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-026",
+  "q": "In welcher Kleinstadt spielt die Serie „Stranger Things“?",
+  "a": "Hawkins",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 3
+ },
+ {
+  "id": "pop-027",
+  "q": "Wie heißt die Serie über einen Chemielehrer, der zum Drogenkoch wird?",
+  "a": "Breaking Bad",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-028",
+  "q": "In welcher Serie kämpfen Adelshäuser um den Eisernen Thron?",
+  "a": "Game of Thrones",
+  "alt": [
+   "Das Lied von Eis und Feuer"
+  ],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-029",
+  "q": "Welcher Hobbit trägt den Ring nach Mordor?",
+  "a": "Frodo",
+  "alt": [
+   "Frodo Beutlin",
+   "Frodo Baggins"
+  ],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-030",
+  "q": "Welcher Zauberer begleitet die Gefährten in „Der Herr der Ringe“?",
+  "a": "Gandalf",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-031",
+  "q": "Wer schrieb die Harry-Potter-Bücher?",
+  "a": "J. K. Rowling",
+  "alt": [
+   "Rowling",
+   "Joanne K. Rowling"
+  ],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-032",
+  "q": "Wer gründete Facebook?",
+  "a": "Mark Zuckerberg",
+  "alt": [
+   "Zuckerberg"
+  ],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-033",
+  "q": "Welche App hat einen Geist als Logo?",
+  "a": "Snapchat",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-034",
+  "q": "Wie heißt die berühmte Puppe, deren Freund Ken heißt?",
+  "a": "Barbie",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-035",
+  "q": "Wie heißt der Löwe, der in „Der König der Löwen“ König wird?",
+  "a": "Simba",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-036",
+  "q": "Welcher Superheld kämpft mit dem Hammer Mjölnir?",
+  "a": "Thor",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-037",
+  "q": "Wie heißt der Piraten-Captain aus „Fluch der Karibik“?",
+  "a": "Jack Sparrow",
+  "alt": [
+   "Captain Jack Sparrow"
+  ],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-038",
+  "q": "Welches Tier ist Sonic?",
+  "a": "Igel",
+  "alt": [
+   "ein Igel"
+  ],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-039",
+  "q": "In welchem Spiel sucht die Crew auf einem Raumschiff den Verräter („Impostor“)?",
+  "a": "Among Us",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-040",
+  "q": "Wie heißt die Biene, deren bester Freund Willi ist?",
+  "a": "Maja",
+  "alt": [
+   "Biene Maja"
+  ],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-041",
+  "q": "Welche Farbe hat das Krümelmonster?",
+  "a": "Blau",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-042",
+  "q": "Welcher Sänger hatte mit „Rocket Man“ einen Hit und ist für schrille Brillen bekannt?",
+  "a": "Elton John",
+  "alt": [],
+  "cat": "popkultur",
+  "diff": 3
+ },
+ {
+  "id": "pop-043",
+  "q": "Wie heißt der Cowboy aus „Toy Story“?",
+  "a": "Woody",
+  "alt": [
+   "Sheriff Woody"
+  ],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-044",
+  "q": "Wie heißt der Weltraum-Ranger aus „Toy Story“?",
+  "a": "Buzz Lightyear",
+  "alt": [
+   "Buzz"
+  ],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-045",
+  "q": "Welche Comic-Ente ist Dagobert Ducks Neffe?",
+  "a": "Donald Duck",
+  "alt": [
+   "Donald"
+  ],
+  "cat": "popkultur",
+  "diff": 1
+ },
+ {
+  "id": "pop-046",
+  "q": "Wie heißt das Pferd von Pippi Langstrumpf?",
+  "a": "Kleiner Onkel",
+  "alt": [
+   "Onkel"
+  ],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "pop-047",
+  "q": "Wie heißt der Affe von Pippi Langstrumpf?",
+  "a": "Herr Nilsson",
+  "alt": [
+   "Nilsson"
+  ],
+  "cat": "popkultur",
+  "diff": 2
+ },
+ {
+  "id": "ess-001",
+  "q": "Aus welchem Land stammt die Pizza?",
+  "a": "Italien",
+  "alt": [],
+  "cat": "essen",
+  "diff": 1
+ },
+ {
+  "id": "ess-002",
+  "q": "Aus welchem Land stammt Sushi?",
+  "a": "Japan",
+  "alt": [],
+  "cat": "essen",
+  "diff": 1
+ },
+ {
+  "id": "ess-003",
+  "q": "Aus welchem Getreide wird Bier meistens gebraut?",
+  "a": "Gerste",
+  "alt": [
+   "Gerstenmalz",
+   "Malz"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-004",
+  "q": "Was ist die Hauptzutat von Guacamole?",
+  "a": "Avocado",
+  "alt": [],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-005",
+  "q": "Was ist die Hauptzutat von Hummus?",
+  "a": "Kichererbsen",
+  "alt": [
+   "Kichererbse"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-006",
+  "q": "Aus welchen Früchten wird Wein gemacht?",
+  "a": "Trauben",
+  "alt": [
+   "Weintrauben",
+   "Weinbeeren"
+  ],
+  "cat": "essen",
+  "diff": 1
+ },
+ {
+  "id": "ess-007",
+  "q": "Welches Kraut ist die Hauptzutat von Pesto Genovese?",
+  "a": "Basilikum",
+  "alt": [],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-008",
+  "q": "Welche Nuss steckt in Nutella?",
+  "a": "Haselnuss",
+  "alt": [
+   "Haselnüsse"
+  ],
+  "cat": "essen",
+  "diff": 1
+ },
+ {
+  "id": "ess-009",
+  "q": "Woraus werden Pommes frites gemacht?",
+  "a": "Kartoffeln",
+  "alt": [
+   "Kartoffel"
+  ],
+  "cat": "essen",
+  "diff": 1
+ },
+ {
+  "id": "ess-010",
+  "q": "Wie heißt die kalte spanische Gemüsesuppe?",
+  "a": "Gazpacho",
+  "alt": [],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-011",
+  "q": "Wie heißt das spanische Reisgericht mit Safran?",
+  "a": "Paella",
+  "alt": [],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-012",
+  "q": "Aus welchem Land kommt der Gouda?",
+  "a": "Niederlande",
+  "alt": [
+   "Holland"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-013",
+  "q": "Welcher Stoff macht Chilis scharf?",
+  "a": "Capsaicin",
+  "alt": [
+   "Capsaicinoide",
+   "Capsaizin"
+  ],
+  "cat": "essen",
+  "diff": 3
+ },
+ {
+  "id": "ess-014",
+  "q": "Wie heißt das italienische Dessert mit Mascarpone und Löffelbiskuits?",
+  "a": "Tiramisu",
+  "alt": [],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-015",
+  "q": "Aus welchem Gemüse wird Sauerkraut gemacht?",
+  "a": "Weißkohl",
+  "alt": [
+   "Kohl",
+   "Weißkraut"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-016",
+  "q": "Welches ist das teuerste Gewürz der Welt?",
+  "a": "Safran",
+  "alt": [],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-017",
+  "q": "Welche Farbe hat eine reife Banane?",
+  "a": "Gelb",
+  "alt": [],
+  "cat": "essen",
+  "diff": 1
+ },
+ {
+  "id": "ess-018",
+  "q": "Woraus wird Tofu hergestellt?",
+  "a": "Sojabohnen",
+  "alt": [
+   "Soja"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-019",
+  "q": "Aus welcher Pflanze wird Tequila gebrannt?",
+  "a": "Agave",
+  "alt": [
+   "Blaue Agave"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-020",
+  "q": "Wie heißt Espresso mit viel aufgeschäumter Milch im hohen Glas?",
+  "a": "Latte macchiato",
+  "alt": [
+   "Latte"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-021",
+  "q": "Aus welchem Land kommen Croissant und Baguette?",
+  "a": "Frankreich",
+  "alt": [],
+  "cat": "essen",
+  "diff": 1
+ },
+ {
+  "id": "ess-022",
+  "q": "Woraus wird Popcorn gemacht?",
+  "a": "Mais",
+  "alt": [],
+  "cat": "essen",
+  "diff": 1
+ },
+ {
+  "id": "ess-023",
+  "q": "Aus welcher Milch wird Mozzarella di Bufala gemacht?",
+  "a": "Büffelmilch",
+  "alt": [
+   "Büffel",
+   "Wasserbüffelmilch"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-024",
+  "q": "Wie heißt die Ananas auf Englisch?",
+  "a": "Pineapple",
+  "alt": [],
+  "cat": "essen",
+  "diff": 1
+ },
+ {
+  "id": "ess-025",
+  "q": "Was mischt man in einem Radler zum Bier?",
+  "a": "Zitronenlimonade",
+  "alt": [
+   "Limonade",
+   "Limo",
+   "Sprite"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-026",
+  "q": "Aus welcher Stadt stammt die Weißwurst?",
+  "a": "München",
+  "alt": [],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-027",
+  "q": "Welches Gemüse färbt Borschtsch rot?",
+  "a": "Rote Bete",
+  "alt": [
+   "Rote Beete",
+   "Rote Rübe"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-028",
+  "q": "Wie heißt das Gericht aus verquirlten Eiern, die in der Pfanne gestockt werden?",
+  "a": "Rührei",
+  "alt": [
+   "Omelett"
+  ],
+  "cat": "essen",
+  "diff": 1
+ },
+ {
+  "id": "ess-029",
+  "q": "Woraus besteht Marzipan hauptsächlich?",
+  "a": "Mandeln",
+  "alt": [
+   "Mandeln und Zucker"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-030",
+  "q": "Aus welchem Land stammt Pad Thai?",
+  "a": "Thailand",
+  "alt": [],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-031",
+  "q": "Wie heißt der ungarische Eintopf mit Paprika und Rindfleisch?",
+  "a": "Gulasch",
+  "alt": [
+   "Gulaschsuppe"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-032",
+  "q": "Wie heißt das panierte Kalbfleisch aus Wien?",
+  "a": "Wiener Schnitzel",
+  "alt": [
+   "Schnitzel"
+  ],
+  "cat": "essen",
+  "diff": 1
+ },
+ {
+  "id": "ess-033",
+  "q": "Wie heißt das Gericht, bei dem man Brot in geschmolzenen Käse tunkt?",
+  "a": "Käsefondue",
+  "alt": [
+   "Fondue"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-034",
+  "q": "Wie heißt das Schweizer Gericht aus geriebenen, gebratenen Kartoffeln?",
+  "a": "Rösti",
+  "alt": [],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-035",
+  "q": "Woraus wird Risotto gemacht?",
+  "a": "Reis",
+  "alt": [
+   "Risottoreis"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-036",
+  "q": "Was ist die Hauptzutat von Falafel?",
+  "a": "Kichererbsen",
+  "alt": [
+   "Saubohnen",
+   "Ackerbohnen",
+   "Bohnen"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-037",
+  "q": "Wie viele Kalorien hat ein Liter Wasser?",
+  "a": "0",
+  "alt": [
+   "null",
+   "keine"
+  ],
+  "cat": "essen",
+  "diff": 1
+ },
+ {
+  "id": "ess-038",
+  "q": "Aus welchem Obst wird Cidre gemacht?",
+  "a": "Äpfel",
+  "alt": [
+   "Apfel"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-039",
+  "q": "Was ist Wasabi?",
+  "a": "Japanischer Meerrettich",
+  "alt": [
+   "Meerrettich",
+   "Wasabi-Wurzel"
+  ],
+  "cat": "essen",
+  "diff": 3
+ },
+ {
+  "id": "ess-040",
+  "q": "Wie heißt das Münchner Volksfest mit viel Bier?",
+  "a": "Oktoberfest",
+  "alt": [
+   "Wiesn"
+  ],
+  "cat": "essen",
+  "diff": 1
+ },
+ {
+  "id": "ess-041",
+  "q": "Wie heißt das italienische Nudelgericht mit Ei, Speck und Käse (ohne Sahne)?",
+  "a": "Spaghetti Carbonara",
+  "alt": [
+   "Carbonara"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-042",
+  "q": "Aus welchem Land stammen Tacos?",
+  "a": "Mexiko",
+  "alt": [],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-043",
+  "q": "Was ist der Hauptbestandteil von Ketchup?",
+  "a": "Tomaten",
+  "alt": [
+   "Tomate",
+   "Tomatenmark"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-044",
+  "q": "Welches Getränk wird aus Kakaobohnen gemacht – Kaffee oder Kakao?",
+  "a": "Kakao",
+  "alt": [
+   "heiße Schokolade"
+  ],
+  "cat": "essen",
+  "diff": 1
+ },
+ {
+  "id": "ess-045",
+  "q": "Wie nennt man einen Kaffee mit einem Schuss Milchschaum, der Name heißt „gefleckt“?",
+  "a": "Macchiato",
+  "alt": [
+   "Espresso macchiato"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "ess-046",
+  "q": "Was ist ein „Berliner“ beim Bäcker?",
+  "a": "Ein Krapfen",
+  "alt": [
+   "Krapfen",
+   "Pfannkuchen",
+   "Kreppel",
+   "Berliner Pfannkuchen"
+  ],
+  "cat": "essen",
+  "diff": 2
+ },
+ {
+  "id": "spr-001",
+  "q": "Was ist das Gegenteil von „heiß“?",
+  "a": "Kalt",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-002",
+  "q": "Wie viele Buchstaben hat das Alphabet ohne Umlaute und ß?",
+  "a": "26",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-003",
+  "q": "Was heißt „Danke“ auf Spanisch?",
+  "a": "Gracias",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-004",
+  "q": "Was heißt „Danke“ auf Italienisch?",
+  "a": "Grazie",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-005",
+  "q": "Was heißt „Hund“ auf Französisch?",
+  "a": "Chien",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-006",
+  "q": "Was heißt „Katze“ auf Englisch?",
+  "a": "Cat",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-007",
+  "q": "Wie lautet die Mehrzahl von „Kaktus“?",
+  "a": "Kakteen",
+  "alt": [
+   "Kaktusse"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-008",
+  "q": "Wie lautet die Mehrzahl von „Globus“?",
+  "a": "Globen",
+  "alt": [
+   "Globusse"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-009",
+  "q": "Wie lautet die Mehrzahl von „Atlas“ (das Kartenbuch)?",
+  "a": "Atlanten",
+  "alt": [
+   "Atlasse"
+  ],
+  "cat": "sprache",
+  "diff": 3
+ },
+ {
+  "id": "spr-010",
+  "q": "Was ist das Gegenteil von „Ebbe“?",
+  "a": "Flut",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-011",
+  "q": "Welcher Artikel gehört zu „Butter“?",
+  "a": "die",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-012",
+  "q": "Wie nennt man ein Wort, das rückwärts gelesen gleich bleibt, wie „Anna“?",
+  "a": "Palindrom",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-013",
+  "q": "Wie nennt man Wörter mit gleicher Bedeutung?",
+  "a": "Synonyme",
+  "alt": [
+   "Synonym"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-014",
+  "q": "Wie nennt man Wörter mit gegenteiliger Bedeutung?",
+  "a": "Antonyme",
+  "alt": [
+   "Antonym",
+   "Gegenwörter"
+  ],
+  "cat": "sprache",
+  "diff": 3
+ },
+ {
+  "id": "spr-015",
+  "q": "Welche Sprache spricht man in Brasilien?",
+  "a": "Portugiesisch",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-016",
+  "q": "Welche Sprache spricht man in Mexiko hauptsächlich?",
+  "a": "Spanisch",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-017",
+  "q": "Wie viele Landessprachen hat die Schweiz?",
+  "a": "4",
+  "alt": [
+   "vier"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-018",
+  "q": "Welcher Buchstabe kommt in deutschen Texten am häufigsten vor?",
+  "a": "E",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-019",
+  "q": "Steigere „gut“: gut, besser, …?",
+  "a": "am besten",
+  "alt": [
+   "beste",
+   "best"
+  ],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-020",
+  "q": "Wer schrieb „Faust“?",
+  "a": "Johann Wolfgang von Goethe",
+  "alt": [
+   "Goethe"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-021",
+  "q": "Wer schrieb „Die Räuber“ und „Wilhelm Tell“?",
+  "a": "Friedrich Schiller",
+  "alt": [
+   "Schiller"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-022",
+  "q": "In welchem Märchen trifft ein Mädchen mit roter Kappe den Wolf?",
+  "a": "Rotkäppchen",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-023",
+  "q": "Welche Brüder sammelten berühmte deutsche Märchen?",
+  "a": "Brüder Grimm",
+  "alt": [
+   "Grimm",
+   "Gebrüder Grimm"
+  ],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-024",
+  "q": "Welches Märchenmädchen lebt bei den sieben Zwergen?",
+  "a": "Schneewittchen",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-025",
+  "q": "Was bedeutet das englische Wort „bridge“?",
+  "a": "Brücke",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-026",
+  "q": "Was bedeutet das englische Wort „handy“ auf Deutsch?",
+  "a": "praktisch",
+  "alt": [
+   "handlich",
+   "nützlich"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-027",
+  "q": "Was bedeutet „Bon appétit“?",
+  "a": "Guten Appetit",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-028",
+  "q": "Welches Satzzeichen steht am Ende einer Frage?",
+  "a": "Fragezeichen",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-029",
+  "q": "Wie nennt man ein „Tuwort“ in der Grammatik?",
+  "a": "Verb",
+  "alt": [
+   "Zeitwort",
+   "Tätigkeitswort"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-030",
+  "q": "Wie nennt man ein „Wiewort“ in der Grammatik?",
+  "a": "Adjektiv",
+  "alt": [
+   "Eigenschaftswort"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-031",
+  "q": "Welcher Ritter kämpft in einem spanischen Roman gegen Windmühlen?",
+  "a": "Don Quijote",
+  "alt": [
+   "Don Quixote",
+   "Don Quichotte"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-032",
+  "q": "Was heißt „Auf Wiedersehen“ auf Italienisch?",
+  "a": "Arrivederci",
+  "alt": [
+   "Ciao"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-033",
+  "q": "Wie heißt „Kindergarten“ auf Englisch?",
+  "a": "Kindergarten",
+  "alt": [
+   "preschool",
+   "nursery school"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-034",
+  "q": "Wie viele „h“ stecken im Wort „Rhythmus“?",
+  "a": "2",
+  "alt": [
+   "zwei"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-035",
+  "q": "Wie viele Silben hat das Wort „Banane“?",
+  "a": "3",
+  "alt": [
+   "drei"
+  ],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-036",
+  "q": "Wer schrieb „Romeo und Julia“?",
+  "a": "William Shakespeare",
+  "alt": [
+   "Shakespeare"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-037",
+  "q": "Was heißt „Schmetterling“ auf Englisch?",
+  "a": "Butterfly",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-038",
+  "q": "Wie lautet die Mehrzahl von „Pizza“?",
+  "a": "Pizzas",
+  "alt": [
+   "Pizzen"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-039",
+  "q": "Was heißt „Hallo“ auf Spanisch?",
+  "a": "Hola",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-040",
+  "q": "Was heißt „Ja“ auf Russisch?",
+  "a": "Da",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-041",
+  "q": "Wie nennt man ein Namenwort in der Grammatik?",
+  "a": "Nomen",
+  "alt": [
+   "Substantiv",
+   "Hauptwort",
+   "Namenwort"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-042",
+  "q": "Was ist das Gegenteil von „laut“?",
+  "a": "Leise",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 1
+ },
+ {
+  "id": "spr-043",
+  "q": "Was bedeutet das englische Wort „become“ auf Deutsch?",
+  "a": "werden",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-044",
+  "q": "Was bedeutet das englische Wort „gift“?",
+  "a": "Geschenk",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-045",
+  "q": "Wie heißt die Vergangenheit von „ich gehe“ (Präteritum)?",
+  "a": "ich ging",
+  "alt": [
+   "ging"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-046",
+  "q": "Was ist das Gegenteil von „Anfang“?",
+  "a": "Ende",
+  "alt": [],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "spr-047",
+  "q": "Wie viele Wörter hat der Satz „Ich bin müde.“?",
+  "a": "3",
+  "alt": [
+   "drei"
+  ],
+  "cat": "sprache",
+  "diff": 2
+ },
+ {
+  "id": "mat-001",
+  "q": "Wie viel ist 7 mal 8?",
+  "a": "56",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-002",
+  "q": "Wie viel ist 12 mal 12?",
+  "a": "144",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-003",
+  "q": "Wie viel ist 9 mal 7?",
+  "a": "63",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-004",
+  "q": "Wie viel ist 15 plus 27?",
+  "a": "42",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-005",
+  "q": "Wie viel ist 100 geteilt durch 4?",
+  "a": "25",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-006",
+  "q": "Wie viel ist 13 mal 3?",
+  "a": "39",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-007",
+  "q": "Was ist die Wurzel aus 81?",
+  "a": "9",
+  "alt": [
+   "neun"
+  ],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-008",
+  "q": "Was ist die Wurzel aus 144?",
+  "a": "12",
+  "alt": [
+   "zwölf"
+  ],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-009",
+  "q": "Wie viel ist 2 hoch 10?",
+  "a": "1024",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 3
+ },
+ {
+  "id": "mat-010",
+  "q": "Wie viel ist 3 hoch 3?",
+  "a": "27",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-011",
+  "q": "Wie viele Seiten hat ein Sechseck?",
+  "a": "6",
+  "alt": [
+   "sechs"
+  ],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-012",
+  "q": "Wie viele Ecken hat ein Würfel?",
+  "a": "8",
+  "alt": [
+   "acht"
+  ],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-013",
+  "q": "Wie viele Kanten hat ein Würfel?",
+  "a": "12",
+  "alt": [
+   "zwölf"
+  ],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-014",
+  "q": "Wie viel Grad hat ein rechter Winkel?",
+  "a": "90",
+  "alt": [
+   "90 Grad"
+  ],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-015",
+  "q": "Wie groß ist die Winkelsumme im Dreieck?",
+  "a": "180 Grad",
+  "alt": [
+   "180"
+  ],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-016",
+  "q": "Wie viel Grad hat ein voller Kreis?",
+  "a": "360",
+  "alt": [
+   "360 Grad"
+  ],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-017",
+  "q": "Wie lauten die ersten drei Ziffern der Kreiszahl Pi?",
+  "a": "3,14",
+  "alt": [
+   "3.14",
+   "314"
+  ],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-018",
+  "q": "Wie viele Minuten hat ein Tag?",
+  "a": "1440",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-019",
+  "q": "Wie viele Sekunden hat eine Stunde?",
+  "a": "3600",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-020",
+  "q": "Wie viele Tage hat ein Schaltjahr?",
+  "a": "366",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-021",
+  "q": "Wie viele Wochen hat ein Jahr ungefähr?",
+  "a": "52",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-022",
+  "q": "Wie viel sind 25 Prozent von 200?",
+  "a": "50",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-023",
+  "q": "Wie viel sind 10 Prozent von 350?",
+  "a": "35",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-024",
+  "q": "Welche ist die kleinste Primzahl?",
+  "a": "2",
+  "alt": [
+   "zwei"
+  ],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-025",
+  "q": "Ist 1 eine Primzahl?",
+  "a": "Nein",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-026",
+  "q": "Wie viele Nullen hat eine Million?",
+  "a": "6",
+  "alt": [
+   "sechs"
+  ],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-027",
+  "q": "Wie viele Nullen hat eine Milliarde?",
+  "a": "9",
+  "alt": [
+   "neun"
+  ],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-028",
+  "q": "Wie schreibt man 50 in römischen Ziffern?",
+  "a": "L",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-029",
+  "q": "Welche Zahl ist das römische X?",
+  "a": "10",
+  "alt": [
+   "zehn"
+  ],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-030",
+  "q": "Welche Zahl schreibt man römisch als MM?",
+  "a": "2000",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-031",
+  "q": "Was ist die Hälfte von einem Viertel?",
+  "a": "ein Achtel",
+  "alt": [
+   "1/8",
+   "0,125",
+   "Achtel"
+  ],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-032",
+  "q": "Wie viele Zentimeter hat ein Meter?",
+  "a": "100",
+  "alt": [
+   "hundert"
+  ],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-033",
+  "q": "Wie viele Gramm hat ein Kilogramm?",
+  "a": "1000",
+  "alt": [
+   "tausend"
+  ],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-034",
+  "q": "Wie viele Milliliter hat ein Liter?",
+  "a": "1000",
+  "alt": [
+   "tausend"
+  ],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-035",
+  "q": "Wie viel ist 1000 minus 7?",
+  "a": "993",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-036",
+  "q": "Wie viel ist 17 mal 4?",
+  "a": "68",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-037",
+  "q": "Wie viel ist 6 Fakultät (6!)?",
+  "a": "720",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 3
+ },
+ {
+  "id": "mat-038",
+  "q": "Wie geht die Reihe weiter: 2, 4, 8, 16, …?",
+  "a": "32",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-039",
+  "q": "Wie geht die Reihe weiter: 1, 1, 2, 3, 5, 8, …?",
+  "a": "13",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-040",
+  "q": "Wie heißt ein Viereck mit vier gleich langen Seiten und vier rechten Winkeln?",
+  "a": "Quadrat",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-041",
+  "q": "Wie berechnet man die Fläche eines Rechtecks?",
+  "a": "Länge mal Breite",
+  "alt": [
+   "a mal b",
+   "a*b",
+   "Länge x Breite",
+   "Seite mal Seite"
+  ],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-042",
+  "q": "Wie viele Stück sind ein Dutzend?",
+  "a": "12",
+  "alt": [
+   "zwölf"
+  ],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-043",
+  "q": "Wie viele Stunden haben drei Tage?",
+  "a": "72",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-044",
+  "q": "Wie viel ist 0,5 plus 0,25?",
+  "a": "0,75",
+  "alt": [
+   "3/4",
+   "drei Viertel",
+   "dreiviertel"
+  ],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-045",
+  "q": "Wie viel ist 11 mal 11?",
+  "a": "121",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-046",
+  "q": "Wie viel ist minus 5 mal minus 4?",
+  "a": "20",
+  "alt": [
+   "plus 20",
+   "+20"
+  ],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-047",
+  "q": "Wie viele Monate haben 28 Tage?",
+  "a": "Alle",
+  "alt": [
+   "12",
+   "zwölf",
+   "alle zwölf"
+  ],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-048",
+  "q": "Wie viel ist ein Drittel von 90?",
+  "a": "30",
+  "alt": [],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-049",
+  "q": "Wie viel ist 8 mal 125?",
+  "a": "1000",
+  "alt": [
+   "tausend"
+  ],
+  "cat": "mathe",
+  "diff": 2
+ },
+ {
+  "id": "mat-050",
+  "q": "Wie viele Seiten hat ein Dreieck?",
+  "a": "3",
+  "alt": [
+   "drei"
+  ],
+  "cat": "mathe",
+  "diff": 1
+ },
+ {
+  "id": "mat-051",
+  "q": "Wie viel ist das Doppelte von 3,5?",
+  "a": "7",
+  "alt": [
+   "sieben"
+  ],
+  "cat": "mathe",
+  "diff": 2
+ }
+]
