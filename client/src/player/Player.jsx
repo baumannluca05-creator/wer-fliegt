@@ -114,7 +114,7 @@ function JoinForm({ initialCode, onJoin, notice }) {
         className="input big"
         maxLength={16}
         autoComplete="nickname"
-        placeholder="z. B. Luca"
+        placeholder="z. B. Alex"
         value={name}
         onChange={(e) => setName(e.target.value)}
         autoFocus={Boolean(initialCode)}
