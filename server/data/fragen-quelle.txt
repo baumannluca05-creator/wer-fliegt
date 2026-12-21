@@ -409,3 +409,167 @@
 2|Wie viel ist 8 mal 125?|1000|tausend
 1|Wie viele Seiten hat ein Dreieck?|3|drei
 2|Wie viel ist das Doppelte von 3,5?|7|sieben
+
+## stream
+# Eigene Fragen im Stil von Stream-Quizshows: schnell, leicht, unter Zeitdruck fail-trächtig.
+1|Wie viele Tage hat eine Woche?|7|sieben
+1|Welche Farbe hat eine reife Tomate?|Rot
+1|Wie viele Monate hat ein Jahr?|12|zwölf
+1|Welcher Monat hat die wenigsten Tage?|Februar
+1|Wie heißt der erste Monat des Jahres?|Januar
+1|Welcher Wochentag kommt nach Mittwoch?|Donnerstag
+1|Was ist das Gegenteil von „oben“?|Unten
+1|Wie viele Finger hat ein Mensch an beiden Händen zusammen?|10|zehn
+1|Welche Farben hat die deutsche Flagge?|Schwarz, Rot, Gold|Schwarz Rot Gold;Schwarz-Rot-Gold
+1|Welche Farben hat die französische Flagge?|Blau, Weiß, Rot|Blau Weiß Rot;Blau-Weiß-Rot
+1|Welches Tier macht „Muh“?|Kuh|Rind
+1|Wie viele Räder hat ein Fahrrad?|2|zwei
+1|Wie viele Beine hat ein Hund?|4|vier
+1|Was ist das Gegenteil von „Tag“?|Nacht
+1|Welche Jahreszeit kommt nach dem Sommer?|Herbst
+1|An welchem Datum ist Heiligabend?|24. Dezember|24.12.
+1|An welchem Datum ist Silvester?|31. Dezember|31.12.
+1|Wie viele Kerzen brennen am vierten Advent?|4|vier
+1|Wer bringt laut Brauch an Ostern die Eier?|Osterhase|Hase
+1|Wie viele Minuten hat eine Stunde?|60|sechzig
+1|Wie viele Stunden hat ein Tag?|24|vierundzwanzig
+1|Wie viele Sekunden hat eine Minute?|60|sechzig
+1|Wie viel ist die Hälfte von 100?|50|fünfzig
+2|Wie viel ist 2 plus 2 mal 2?|6|sechs
+1|Wie viele Seiten hat ein Spielwürfel?|6|sechs
+2|Wie viele Augen hat ein Spielwürfel insgesamt?|21|einundzwanzig
+2|Welche Zahl liegt auf einem Würfel gegenüber der 6?|1|eins
+2|Wie viele Karten hat ein Skatblatt?|32|zweiunddreißig
+2|Wie viele Karten hat ein Pokerblatt ohne Joker?|52
+1|Welche Farbe entsteht aus Rot und Gelb?|Orange
+1|Welche Farbe entsteht aus Rot und Blau?|Lila|Violett;Purpur
+1|Welche Farbe entsteht aus Rot und Weiß?|Rosa|Pink
+1|Welches Obst ist gelb und krumm?|Banane
+1|Was legt ein Huhn?|Eier|Ei
+1|Wie heißt das männliche Huhn?|Hahn
+1|Wie heißt ein junges Schaf?|Lamm
+1|Wie heißt ein junges Pferd?|Fohlen
+1|Wie heißt ein junger Hund?|Welpe
+1|Welches Tier hat einen Rüssel?|Elefant
+1|Welches Tier hat den längsten Hals?|Giraffe
+1|Welches Tier trägt sein Haus auf dem Rücken?|Schnecke|Schildkröte
+1|Welcher Vogel kann nicht fliegen und lebt in der Antarktis?|Pinguin
+1|Welcher Vogel ist das Wappentier Deutschlands?|Adler|Bundesadler
+1|Welches Tier nennt man den „König der Tiere“?|Löwe
+2|Wie viele Höcker hat ein Dromedar?|1|einen;eins
+2|Wie viele Höcker hat ein Trampeltier?|2|zwei
+1|Was frisst ein Panda hauptsächlich?|Bambus
+1|Wie heißt das Rentier des Weihnachtsmanns mit der roten Nase?|Rudolph|Rudolf
+1|Woraus wird Käse gemacht?|Milch
+1|Woraus wird Butter gemacht?|Sahne|Milch;Rahm
+1|Welche Zutat lässt Brotteig aufgehen?|Hefe|Sauerteig;Backpulver
+1|Welches Gemüse bringt einen beim Schneiden zum Weinen?|Zwiebel|Zwiebeln
+1|Welches Gemüse ist die Nase eines Schneemanns?|Karotte|Möhre;Mohrrübe
+2|Nach welcher italienischen Stadt ist die Bolognese-Soße benannt?|Bologna
+2|Wie heißen Kartoffeln in Österreich?|Erdäpfel|Erdapfel
+2|Wie heißt ein Brötchen in Berlin?|Schrippe
+2|Wie heißt ein Brötchen in Bayern?|Semmel
+1|Wie viele Meter hat ein Kilometer?|1000|tausend
+2|Wie viele Tage hat der April?|30|dreißig
+2|Wie viele Tage hat der August?|31|einunddreißig
+1|Wie heißt unser Heimatplanet?|Erde
+1|Was kreist um die Erde: die Sonne oder der Mond?|Der Mond|Mond
+1|In welcher Himmelsrichtung geht die Sonne auf?|Osten|Ost
+2|In welcher Himmelsrichtung geht die Sonne unter?|Westen|West
+1|Wie viele Haupthimmelsrichtungen gibt es?|4|vier
+1|Was ist das Gegenteil von Norden?|Süden|Süd
+1|Welcher Kontinent ist der größte?|Asien
+2|Welcher Kontinent ist der kleinste?|Australien|Ozeanien
+1|Auf welchem Kontinent liegt Brasilien?|Südamerika|Amerika
+1|Auf welchem Kontinent liegt Deutschland?|Europa
+1|Wie heißt die Hauptstadt der USA?|Washington|Washington D.C.
+1|Wie heißt die Hauptstadt von Russland?|Moskau
+1|Wie heißt die Hauptstadt des Vereinigten Königreichs?|London
+2|Wie heißt die Hauptstadt von China?|Peking|Beijing
+2|Wie heißt die Hauptstadt der Niederlande?|Amsterdam
+2|Wie heißt die Hauptstadt von Belgien?|Brüssel
+2|Wie heißt die Hauptstadt von Polen?|Warschau
+2|Wie heißt die Hauptstadt von Griechenland?|Athen
+2|Wie heißt die Hauptstadt von Ägypten?|Kairo
+2|Wie heißt die Hauptstadt von Schweden?|Stockholm
+2|Wie heißt die Hauptstadt von Dänemark?|Kopenhagen
+1|In welchem Land liegt Barcelona?|Spanien
+1|In welchem Land liegt Venedig?|Italien
+1|In welchem Land steht der Eiffelturm?|Frankreich
+1|In welcher Stadt steht der Big Ben?|London
+2|In welcher Stadt steht die Freiheitsstatue?|New York|New York City;NYC
+2|In welcher Stadt steht das Opernhaus mit den segelförmigen Dächern?|Sydney
+1|In welchem Bundesland liegt München?|Bayern
+1|Welche Sprache spricht man in Frankreich?|Französisch
+2|Welche Sprache spricht man in Argentinien?|Spanisch
+2|Welche Amtssprache hat Kanada neben Englisch?|Französisch
+1|Wie viele Buchstaben hat das Wort „Hund“?|4|vier
+1|Mit welchem Buchstaben endet das Alphabet?|Z
+1|Welcher Buchstabe kommt nach dem F?|G
+2|Welcher Buchstabe kommt im Alphabet vor dem P?|O
+2|Wie viele Vokale hat das Alphabet (ohne Umlaute)?|5|fünf
+1|Wie lautet die Mehrzahl von „Maus“?|Mäuse
+1|Was ist das Gegenteil von „klug“?|Dumm|doof
+1|Wie viele Spieler stehen bei einem Tennis-Doppel insgesamt auf dem Platz?|4|vier
+1|Mit welchem Körperteil darf ein Feldspieler den Fußball nicht spielen?|Hand|Hände;Arm;Arme
+2|Welche Form hat ein Rugbyball?|Oval|eiförmig;Ei
+1|Welche Farbe hat das Trikot des Führenden der Tour de France?|Gelb
+1|Wie heißt das Sportfest mit den fünf Ringen?|Olympische Spiele|Olympia
+1|Wie viele Minuten dauert eine Halbzeit beim Fußball?|45
+2|Wie oft darf ein Volleyball-Team den Ball berühren, bevor er rüber muss?|3|drei;dreimal
+1|Was bedeutet eine rote Ampel?|Anhalten|stehen bleiben;Halt;Stopp;warten
+1|Bei welcher Ampelfarbe darf man fahren?|Grün
+1|Wie viele Lichter hat eine normale Autoampel?|3|drei
+1|Welche Notrufnummer hat die Feuerwehr in Deutschland?|112
+2|Welche Notrufnummer hat die Polizei in Deutschland?|110
+2|Welche Form hat ein Stoppschild?|Achteck|achteckig;Oktagon
+1|Womit schreibt man an eine Schultafel?|Kreide
+1|Wie viele Saiten hat eine normale Gitarre?|6|sechs
+3|Wie viele Tasten hat ein normales Klavier?|88
+1|Welches Instrument hat schwarze und weiße Tasten?|Klavier|Piano;Flügel;Keyboard
+1|Welche Farbe haben die Schlümpfe?|Blau
+1|Wie heißt die Freundin von Micky Maus?|Minnie|Minnie Maus
+2|Wie heißt der Hund von Micky Maus?|Pluto
+1|Wie viele Zwerge leben bei Schneewittchen?|7|sieben
+1|Was verliert Aschenputtel auf der Treppe?|Einen Schuh|Schuh;Glasschuh;Pantoffel
+2|Wie viele Musketiere stecken im Titel des berühmten Romans?|3|drei
+1|Wie heißt Batmans Erzfeind mit grünen Haaren?|Joker|Der Joker
+1|Welche Farbe hat Supermans Umhang?|Rot
+1|Wie heißt Harry Potters rothaariger bester Freund?|Ron|Ron Weasley
+2|Wie heißt Harry Potters Eule?|Hedwig
+2|Von welchem Gleis fährt der Hogwarts-Express?|9 3/4|neundreiviertel;9¾;9,75
+1|Wie heißt das Spiel, in dem fallende Steine Reihen bilden müssen?|Tetris
+1|Welche Farbe hat Pac-Man?|Gelb
+1|Wie heißt die App für kurze Videos mit einer Musiknote als Logo?|TikTok
+1|Welche Firma stellt das iPhone her?|Apple
+1|Von welcher Firma ist die PlayStation?|Sony
+1|Von welcher Firma ist die Xbox?|Microsoft
+1|Auf welcher Plattform mit lila Logo streamen viele Streamer live?|Twitch
+2|Wer gründete Microsoft zusammen mit Paul Allen?|Bill Gates|Gates
+2|Wer stellte 2007 als Apple-Chef das erste iPhone vor?|Steve Jobs|Jobs
+2|Wie viele Bits hat ein Byte?|8|acht
+1|Wofür steht „www“ in Internetadressen?|World Wide Web
+1|Wie viele Zacken hat ein Stern auf der US-Flagge?|5|fünf
+2|Wie viele Sterne hat die US-Flagge?|50|fünfzig
+2|Wie viele Sterne hat die Europaflagge?|12|zwölf
+1|Welche Farbe hat der Kreis auf der Flagge Japans?|Rot
+1|Welches Land hat ein Ahornblatt auf der Flagge?|Kanada
+1|Welche Farbe haben Briefkästen der Deutschen Post?|Gelb
+1|Wie viele Zehen hat ein Mensch insgesamt?|10|zehn
+1|Auf welcher Seite der Brust schlägt das Herz eher – links oder rechts?|Links|links
+1|Mit welchem Organ denkt man?|Gehirn|Hirn
+1|Mit welchem Organ atmet der Mensch?|Lunge|Lungen
+1|Welches Organ pumpt das Blut durch den Körper?|Herz
+2|Wie viele Liter Blut hat ein Erwachsener ungefähr?|5 Liter|5;fünf;5-6 Liter;6 Liter
+2|Wie heißt der längste Knochen des Menschen?|Oberschenkelknochen|Femur;Oberschenkel
+1|Wie nennt man gefrorenes Wasser?|Eis
+1|Wie nennt man Wasser als Gas?|Wasserdampf|Dampf
+1|Was entsteht, wenn Sonne auf Regentropfen scheint?|Regenbogen
+1|Was ist schneller: Licht oder Schall?|Licht
+1|Wie viele Ecken hat ein Quadrat?|4|vier
+1|Wie viel ist 10 mal 10?|100|hundert
+2|Wie viel ist 15 mal 4?|60|sechzig
+2|Wie viel ist ein Viertel von 100?|25|fünfundzwanzig
+1|Wie viele Tage hat ein normales Jahr?|365
+1|Wie viele Spieler sind bei „Mensch ärgere dich nicht“ höchstens dabei?|4|vier
+2|Wie viele Felder hat ein Tic-Tac-Toe-Spiel?|9|neun

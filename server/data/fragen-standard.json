@@ -3611,5 +3611,1491 @@
   ],
   "cat": "mathe",
   "diff": 2
+ },
+ {
+  "id": "str-001",
+  "q": "Wie viele Tage hat eine Woche?",
+  "a": "7",
+  "alt": [
+   "sieben"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-002",
+  "q": "Welche Farbe hat eine reife Tomate?",
+  "a": "Rot",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-003",
+  "q": "Wie viele Monate hat ein Jahr?",
+  "a": "12",
+  "alt": [
+   "zwölf"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-004",
+  "q": "Welcher Monat hat die wenigsten Tage?",
+  "a": "Februar",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-005",
+  "q": "Wie heißt der erste Monat des Jahres?",
+  "a": "Januar",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-006",
+  "q": "Welcher Wochentag kommt nach Mittwoch?",
+  "a": "Donnerstag",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-007",
+  "q": "Was ist das Gegenteil von „oben“?",
+  "a": "Unten",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-008",
+  "q": "Wie viele Finger hat ein Mensch an beiden Händen zusammen?",
+  "a": "10",
+  "alt": [
+   "zehn"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-009",
+  "q": "Welche Farben hat die deutsche Flagge?",
+  "a": "Schwarz, Rot, Gold",
+  "alt": [
+   "Schwarz Rot Gold",
+   "Schwarz-Rot-Gold"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-010",
+  "q": "Welche Farben hat die französische Flagge?",
+  "a": "Blau, Weiß, Rot",
+  "alt": [
+   "Blau Weiß Rot",
+   "Blau-Weiß-Rot"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-011",
+  "q": "Welches Tier macht „Muh“?",
+  "a": "Kuh",
+  "alt": [
+   "Rind"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-012",
+  "q": "Wie viele Räder hat ein Fahrrad?",
+  "a": "2",
+  "alt": [
+   "zwei"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-013",
+  "q": "Wie viele Beine hat ein Hund?",
+  "a": "4",
+  "alt": [
+   "vier"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-014",
+  "q": "Was ist das Gegenteil von „Tag“?",
+  "a": "Nacht",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-015",
+  "q": "Welche Jahreszeit kommt nach dem Sommer?",
+  "a": "Herbst",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-016",
+  "q": "An welchem Datum ist Heiligabend?",
+  "a": "24. Dezember",
+  "alt": [
+   "24.12."
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-017",
+  "q": "An welchem Datum ist Silvester?",
+  "a": "31. Dezember",
+  "alt": [
+   "31.12."
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-018",
+  "q": "Wie viele Kerzen brennen am vierten Advent?",
+  "a": "4",
+  "alt": [
+   "vier"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-019",
+  "q": "Wer bringt laut Brauch an Ostern die Eier?",
+  "a": "Osterhase",
+  "alt": [
+   "Hase"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-020",
+  "q": "Wie viele Minuten hat eine Stunde?",
+  "a": "60",
+  "alt": [
+   "sechzig"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-021",
+  "q": "Wie viele Stunden hat ein Tag?",
+  "a": "24",
+  "alt": [
+   "vierundzwanzig"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-022",
+  "q": "Wie viele Sekunden hat eine Minute?",
+  "a": "60",
+  "alt": [
+   "sechzig"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-023",
+  "q": "Wie viel ist die Hälfte von 100?",
+  "a": "50",
+  "alt": [
+   "fünfzig"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-024",
+  "q": "Wie viel ist 2 plus 2 mal 2?",
+  "a": "6",
+  "alt": [
+   "sechs"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-025",
+  "q": "Wie viele Seiten hat ein Spielwürfel?",
+  "a": "6",
+  "alt": [
+   "sechs"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-026",
+  "q": "Wie viele Augen hat ein Spielwürfel insgesamt?",
+  "a": "21",
+  "alt": [
+   "einundzwanzig"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-027",
+  "q": "Welche Zahl liegt auf einem Würfel gegenüber der 6?",
+  "a": "1",
+  "alt": [
+   "eins"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-028",
+  "q": "Wie viele Karten hat ein Skatblatt?",
+  "a": "32",
+  "alt": [
+   "zweiunddreißig"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-029",
+  "q": "Wie viele Karten hat ein Pokerblatt ohne Joker?",
+  "a": "52",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-030",
+  "q": "Welche Farbe entsteht aus Rot und Gelb?",
+  "a": "Orange",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-031",
+  "q": "Welche Farbe entsteht aus Rot und Blau?",
+  "a": "Lila",
+  "alt": [
+   "Violett",
+   "Purpur"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-032",
+  "q": "Welche Farbe entsteht aus Rot und Weiß?",
+  "a": "Rosa",
+  "alt": [
+   "Pink"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-033",
+  "q": "Welches Obst ist gelb und krumm?",
+  "a": "Banane",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-034",
+  "q": "Was legt ein Huhn?",
+  "a": "Eier",
+  "alt": [
+   "Ei"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-035",
+  "q": "Wie heißt das männliche Huhn?",
+  "a": "Hahn",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-036",
+  "q": "Wie heißt ein junges Schaf?",
+  "a": "Lamm",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-037",
+  "q": "Wie heißt ein junges Pferd?",
+  "a": "Fohlen",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-038",
+  "q": "Wie heißt ein junger Hund?",
+  "a": "Welpe",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-039",
+  "q": "Welches Tier hat einen Rüssel?",
+  "a": "Elefant",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-040",
+  "q": "Welches Tier hat den längsten Hals?",
+  "a": "Giraffe",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-041",
+  "q": "Welches Tier trägt sein Haus auf dem Rücken?",
+  "a": "Schnecke",
+  "alt": [
+   "Schildkröte"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-042",
+  "q": "Welcher Vogel kann nicht fliegen und lebt in der Antarktis?",
+  "a": "Pinguin",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-043",
+  "q": "Welcher Vogel ist das Wappentier Deutschlands?",
+  "a": "Adler",
+  "alt": [
+   "Bundesadler"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-044",
+  "q": "Welches Tier nennt man den „König der Tiere“?",
+  "a": "Löwe",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-045",
+  "q": "Wie viele Höcker hat ein Dromedar?",
+  "a": "1",
+  "alt": [
+   "einen",
+   "eins"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-046",
+  "q": "Wie viele Höcker hat ein Trampeltier?",
+  "a": "2",
+  "alt": [
+   "zwei"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-047",
+  "q": "Was frisst ein Panda hauptsächlich?",
+  "a": "Bambus",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-048",
+  "q": "Wie heißt das Rentier des Weihnachtsmanns mit der roten Nase?",
+  "a": "Rudolph",
+  "alt": [
+   "Rudolf"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-049",
+  "q": "Woraus wird Käse gemacht?",
+  "a": "Milch",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-050",
+  "q": "Woraus wird Butter gemacht?",
+  "a": "Sahne",
+  "alt": [
+   "Milch",
+   "Rahm"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-051",
+  "q": "Welche Zutat lässt Brotteig aufgehen?",
+  "a": "Hefe",
+  "alt": [
+   "Sauerteig",
+   "Backpulver"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-052",
+  "q": "Welches Gemüse bringt einen beim Schneiden zum Weinen?",
+  "a": "Zwiebel",
+  "alt": [
+   "Zwiebeln"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-053",
+  "q": "Welches Gemüse ist die Nase eines Schneemanns?",
+  "a": "Karotte",
+  "alt": [
+   "Möhre",
+   "Mohrrübe"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-054",
+  "q": "Nach welcher italienischen Stadt ist die Bolognese-Soße benannt?",
+  "a": "Bologna",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-055",
+  "q": "Wie heißen Kartoffeln in Österreich?",
+  "a": "Erdäpfel",
+  "alt": [
+   "Erdapfel"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-056",
+  "q": "Wie heißt ein Brötchen in Berlin?",
+  "a": "Schrippe",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-057",
+  "q": "Wie heißt ein Brötchen in Bayern?",
+  "a": "Semmel",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-058",
+  "q": "Wie viele Meter hat ein Kilometer?",
+  "a": "1000",
+  "alt": [
+   "tausend"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-059",
+  "q": "Wie viele Tage hat der April?",
+  "a": "30",
+  "alt": [
+   "dreißig"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-060",
+  "q": "Wie viele Tage hat der August?",
+  "a": "31",
+  "alt": [
+   "einunddreißig"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-061",
+  "q": "Wie heißt unser Heimatplanet?",
+  "a": "Erde",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-062",
+  "q": "Was kreist um die Erde: die Sonne oder der Mond?",
+  "a": "Der Mond",
+  "alt": [
+   "Mond"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-063",
+  "q": "In welcher Himmelsrichtung geht die Sonne auf?",
+  "a": "Osten",
+  "alt": [
+   "Ost"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-064",
+  "q": "In welcher Himmelsrichtung geht die Sonne unter?",
+  "a": "Westen",
+  "alt": [
+   "West"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-065",
+  "q": "Wie viele Haupthimmelsrichtungen gibt es?",
+  "a": "4",
+  "alt": [
+   "vier"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-066",
+  "q": "Was ist das Gegenteil von Norden?",
+  "a": "Süden",
+  "alt": [
+   "Süd"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-067",
+  "q": "Welcher Kontinent ist der größte?",
+  "a": "Asien",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-068",
+  "q": "Welcher Kontinent ist der kleinste?",
+  "a": "Australien",
+  "alt": [
+   "Ozeanien"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-069",
+  "q": "Auf welchem Kontinent liegt Brasilien?",
+  "a": "Südamerika",
+  "alt": [
+   "Amerika"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-070",
+  "q": "Auf welchem Kontinent liegt Deutschland?",
+  "a": "Europa",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-071",
+  "q": "Wie heißt die Hauptstadt der USA?",
+  "a": "Washington",
+  "alt": [
+   "Washington D.C."
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-072",
+  "q": "Wie heißt die Hauptstadt von Russland?",
+  "a": "Moskau",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-073",
+  "q": "Wie heißt die Hauptstadt des Vereinigten Königreichs?",
+  "a": "London",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-074",
+  "q": "Wie heißt die Hauptstadt von China?",
+  "a": "Peking",
+  "alt": [
+   "Beijing"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-075",
+  "q": "Wie heißt die Hauptstadt der Niederlande?",
+  "a": "Amsterdam",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-076",
+  "q": "Wie heißt die Hauptstadt von Belgien?",
+  "a": "Brüssel",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-077",
+  "q": "Wie heißt die Hauptstadt von Polen?",
+  "a": "Warschau",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-078",
+  "q": "Wie heißt die Hauptstadt von Griechenland?",
+  "a": "Athen",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-079",
+  "q": "Wie heißt die Hauptstadt von Ägypten?",
+  "a": "Kairo",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-080",
+  "q": "Wie heißt die Hauptstadt von Schweden?",
+  "a": "Stockholm",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-081",
+  "q": "Wie heißt die Hauptstadt von Dänemark?",
+  "a": "Kopenhagen",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-082",
+  "q": "In welchem Land liegt Barcelona?",
+  "a": "Spanien",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-083",
+  "q": "In welchem Land liegt Venedig?",
+  "a": "Italien",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-084",
+  "q": "In welchem Land steht der Eiffelturm?",
+  "a": "Frankreich",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-085",
+  "q": "In welcher Stadt steht der Big Ben?",
+  "a": "London",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-086",
+  "q": "In welcher Stadt steht die Freiheitsstatue?",
+  "a": "New York",
+  "alt": [
+   "New York City",
+   "NYC"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-087",
+  "q": "In welcher Stadt steht das Opernhaus mit den segelförmigen Dächern?",
+  "a": "Sydney",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-088",
+  "q": "In welchem Bundesland liegt München?",
+  "a": "Bayern",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-089",
+  "q": "Welche Sprache spricht man in Frankreich?",
+  "a": "Französisch",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-090",
+  "q": "Welche Sprache spricht man in Argentinien?",
+  "a": "Spanisch",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-091",
+  "q": "Welche Amtssprache hat Kanada neben Englisch?",
+  "a": "Französisch",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-092",
+  "q": "Wie viele Buchstaben hat das Wort „Hund“?",
+  "a": "4",
+  "alt": [
+   "vier"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-093",
+  "q": "Mit welchem Buchstaben endet das Alphabet?",
+  "a": "Z",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-094",
+  "q": "Welcher Buchstabe kommt nach dem F?",
+  "a": "G",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-095",
+  "q": "Welcher Buchstabe kommt im Alphabet vor dem P?",
+  "a": "O",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-096",
+  "q": "Wie viele Vokale hat das Alphabet (ohne Umlaute)?",
+  "a": "5",
+  "alt": [
+   "fünf"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-097",
+  "q": "Wie lautet die Mehrzahl von „Maus“?",
+  "a": "Mäuse",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-098",
+  "q": "Was ist das Gegenteil von „klug“?",
+  "a": "Dumm",
+  "alt": [
+   "doof"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-099",
+  "q": "Wie viele Spieler stehen bei einem Tennis-Doppel insgesamt auf dem Platz?",
+  "a": "4",
+  "alt": [
+   "vier"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-100",
+  "q": "Mit welchem Körperteil darf ein Feldspieler den Fußball nicht spielen?",
+  "a": "Hand",
+  "alt": [
+   "Hände",
+   "Arm",
+   "Arme"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-101",
+  "q": "Welche Form hat ein Rugbyball?",
+  "a": "Oval",
+  "alt": [
+   "eiförmig",
+   "Ei"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-102",
+  "q": "Welche Farbe hat das Trikot des Führenden der Tour de France?",
+  "a": "Gelb",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-103",
+  "q": "Wie heißt das Sportfest mit den fünf Ringen?",
+  "a": "Olympische Spiele",
+  "alt": [
+   "Olympia"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-104",
+  "q": "Wie viele Minuten dauert eine Halbzeit beim Fußball?",
+  "a": "45",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-105",
+  "q": "Wie oft darf ein Volleyball-Team den Ball berühren, bevor er rüber muss?",
+  "a": "3",
+  "alt": [
+   "drei",
+   "dreimal"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-106",
+  "q": "Was bedeutet eine rote Ampel?",
+  "a": "Anhalten",
+  "alt": [
+   "stehen bleiben",
+   "Halt",
+   "Stopp",
+   "warten"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-107",
+  "q": "Bei welcher Ampelfarbe darf man fahren?",
+  "a": "Grün",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-108",
+  "q": "Wie viele Lichter hat eine normale Autoampel?",
+  "a": "3",
+  "alt": [
+   "drei"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-109",
+  "q": "Welche Notrufnummer hat die Feuerwehr in Deutschland?",
+  "a": "112",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-110",
+  "q": "Welche Notrufnummer hat die Polizei in Deutschland?",
+  "a": "110",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-111",
+  "q": "Welche Form hat ein Stoppschild?",
+  "a": "Achteck",
+  "alt": [
+   "achteckig",
+   "Oktagon"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-112",
+  "q": "Womit schreibt man an eine Schultafel?",
+  "a": "Kreide",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-113",
+  "q": "Wie viele Saiten hat eine normale Gitarre?",
+  "a": "6",
+  "alt": [
+   "sechs"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-114",
+  "q": "Wie viele Tasten hat ein normales Klavier?",
+  "a": "88",
+  "alt": [],
+  "cat": "stream",
+  "diff": 3
+ },
+ {
+  "id": "str-115",
+  "q": "Welches Instrument hat schwarze und weiße Tasten?",
+  "a": "Klavier",
+  "alt": [
+   "Piano",
+   "Flügel",
+   "Keyboard"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-116",
+  "q": "Welche Farbe haben die Schlümpfe?",
+  "a": "Blau",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-117",
+  "q": "Wie heißt die Freundin von Micky Maus?",
+  "a": "Minnie",
+  "alt": [
+   "Minnie Maus"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-118",
+  "q": "Wie heißt der Hund von Micky Maus?",
+  "a": "Pluto",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-119",
+  "q": "Wie viele Zwerge leben bei Schneewittchen?",
+  "a": "7",
+  "alt": [
+   "sieben"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-120",
+  "q": "Was verliert Aschenputtel auf der Treppe?",
+  "a": "Einen Schuh",
+  "alt": [
+   "Schuh",
+   "Glasschuh",
+   "Pantoffel"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-121",
+  "q": "Wie viele Musketiere stecken im Titel des berühmten Romans?",
+  "a": "3",
+  "alt": [
+   "drei"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-122",
+  "q": "Wie heißt Batmans Erzfeind mit grünen Haaren?",
+  "a": "Joker",
+  "alt": [
+   "Der Joker"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-123",
+  "q": "Welche Farbe hat Supermans Umhang?",
+  "a": "Rot",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-124",
+  "q": "Wie heißt Harry Potters rothaariger bester Freund?",
+  "a": "Ron",
+  "alt": [
+   "Ron Weasley"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-125",
+  "q": "Wie heißt Harry Potters Eule?",
+  "a": "Hedwig",
+  "alt": [],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-126",
+  "q": "Von welchem Gleis fährt der Hogwarts-Express?",
+  "a": "9 3/4",
+  "alt": [
+   "neundreiviertel",
+   "9¾",
+   "9,75"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-127",
+  "q": "Wie heißt das Spiel, in dem fallende Steine Reihen bilden müssen?",
+  "a": "Tetris",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-128",
+  "q": "Welche Farbe hat Pac-Man?",
+  "a": "Gelb",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-129",
+  "q": "Wie heißt die App für kurze Videos mit einer Musiknote als Logo?",
+  "a": "TikTok",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-130",
+  "q": "Welche Firma stellt das iPhone her?",
+  "a": "Apple",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-131",
+  "q": "Von welcher Firma ist die PlayStation?",
+  "a": "Sony",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-132",
+  "q": "Von welcher Firma ist die Xbox?",
+  "a": "Microsoft",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-133",
+  "q": "Auf welcher Plattform mit lila Logo streamen viele Streamer live?",
+  "a": "Twitch",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-134",
+  "q": "Wer gründete Microsoft zusammen mit Paul Allen?",
+  "a": "Bill Gates",
+  "alt": [
+   "Gates"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-135",
+  "q": "Wer stellte 2007 als Apple-Chef das erste iPhone vor?",
+  "a": "Steve Jobs",
+  "alt": [
+   "Jobs"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-136",
+  "q": "Wie viele Bits hat ein Byte?",
+  "a": "8",
+  "alt": [
+   "acht"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-137",
+  "q": "Wofür steht „www“ in Internetadressen?",
+  "a": "World Wide Web",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-138",
+  "q": "Wie viele Zacken hat ein Stern auf der US-Flagge?",
+  "a": "5",
+  "alt": [
+   "fünf"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-139",
+  "q": "Wie viele Sterne hat die US-Flagge?",
+  "a": "50",
+  "alt": [
+   "fünfzig"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-140",
+  "q": "Wie viele Sterne hat die Europaflagge?",
+  "a": "12",
+  "alt": [
+   "zwölf"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-141",
+  "q": "Welche Farbe hat der Kreis auf der Flagge Japans?",
+  "a": "Rot",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-142",
+  "q": "Welches Land hat ein Ahornblatt auf der Flagge?",
+  "a": "Kanada",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-143",
+  "q": "Welche Farbe haben Briefkästen der Deutschen Post?",
+  "a": "Gelb",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-144",
+  "q": "Wie viele Zehen hat ein Mensch insgesamt?",
+  "a": "10",
+  "alt": [
+   "zehn"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-145",
+  "q": "Auf welcher Seite der Brust schlägt das Herz eher – links oder rechts?",
+  "a": "Links",
+  "alt": [
+   "links"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-146",
+  "q": "Mit welchem Organ denkt man?",
+  "a": "Gehirn",
+  "alt": [
+   "Hirn"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-147",
+  "q": "Mit welchem Organ atmet der Mensch?",
+  "a": "Lunge",
+  "alt": [
+   "Lungen"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-148",
+  "q": "Welches Organ pumpt das Blut durch den Körper?",
+  "a": "Herz",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-149",
+  "q": "Wie viele Liter Blut hat ein Erwachsener ungefähr?",
+  "a": "5 Liter",
+  "alt": [
+   "5",
+   "fünf",
+   "5-6 Liter",
+   "6 Liter"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-150",
+  "q": "Wie heißt der längste Knochen des Menschen?",
+  "a": "Oberschenkelknochen",
+  "alt": [
+   "Femur",
+   "Oberschenkel"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-151",
+  "q": "Wie nennt man gefrorenes Wasser?",
+  "a": "Eis",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-152",
+  "q": "Wie nennt man Wasser als Gas?",
+  "a": "Wasserdampf",
+  "alt": [
+   "Dampf"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-153",
+  "q": "Was entsteht, wenn Sonne auf Regentropfen scheint?",
+  "a": "Regenbogen",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-154",
+  "q": "Was ist schneller: Licht oder Schall?",
+  "a": "Licht",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-155",
+  "q": "Wie viele Ecken hat ein Quadrat?",
+  "a": "4",
+  "alt": [
+   "vier"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-156",
+  "q": "Wie viel ist 10 mal 10?",
+  "a": "100",
+  "alt": [
+   "hundert"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-157",
+  "q": "Wie viel ist 15 mal 4?",
+  "a": "60",
+  "alt": [
+   "sechzig"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-158",
+  "q": "Wie viel ist ein Viertel von 100?",
+  "a": "25",
+  "alt": [
+   "fünfundzwanzig"
+  ],
+  "cat": "stream",
+  "diff": 2
+ },
+ {
+  "id": "str-159",
+  "q": "Wie viele Tage hat ein normales Jahr?",
+  "a": "365",
+  "alt": [],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-160",
+  "q": "Wie viele Spieler sind bei „Mensch ärgere dich nicht“ höchstens dabei?",
+  "a": "4",
+  "alt": [
+   "vier"
+  ],
+  "cat": "stream",
+  "diff": 1
+ },
+ {
+  "id": "str-161",
+  "q": "Wie viele Felder hat ein Tic-Tac-Toe-Spiel?",
+  "a": "9",
+  "alt": [
+   "neun"
+  ],
+  "cat": "stream",
+  "diff": 2
  }
 ]

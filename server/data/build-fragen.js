@@ -8,7 +8,7 @@ import { normalizeQuestion, normalizeAnswer } from '../questions.js'
 const dir = path.dirname(fileURLToPath(import.meta.url))
 const src = fs.readFileSync(path.join(dir, 'fragen-quelle.txt'), 'utf8')
 
-const PREFIX = { geografie: 'geo', geschichte: 'ges', natur: 'nat', sport: 'spo', popkultur: 'pop', essen: 'ess', sprache: 'spr', mathe: 'mat' }
+const PREFIX = { stream: 'str', geografie: 'geo', geschichte: 'ges', natur: 'nat', sport: 'spo', popkultur: 'pop', essen: 'ess', sprache: 'spr', mathe: 'mat' }
 const out = []
 const seen = new Set()
 let cat = null
